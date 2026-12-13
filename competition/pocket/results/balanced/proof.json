@@ -1,0 +1,11 @@
+{
+  "id": "6b1df97783f78225c4a1f2f6",
+  "model": "saarbh/pocket-read-qwen-balanced-2026",
+  "revision": "9b94d0f3e22bf207382cb541c2b56132d14d9832",
+  "hardware": "h200",
+  "duration_seconds": 409.193,
+  "command_seconds": [
+    112.631,
+    274.475
+  ]
+}

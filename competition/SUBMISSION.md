@@ -13,21 +13,17 @@ Our first adapter waited through contact. We shortened the report and taught ear
 
 ## Result
 
-On 384 simulated plays per policy, mean expected points gained per play went from -0.4122404207767833 to 0.5255413960366793. The base made 18 invalid decisions and the adapter made 0. On 366 plays where both answered legally the paired change was 0.2665000848996181 EP. The trained model took 0 sacks. A scripted policy waiting for high pressure or three seconds before taking the widest receiver scored 0.4095311165280822 EP.
+On fresh plays without coaching, the base scored -0.8180141139780782 EP per play, the supervised adapter scored 0.2679300157821141 and the balanced adapter scored 0.555947204681708. Sacks fell from 76 to 0 relative to supervised training. The base made 28 invalid decisions and the balanced adapter made 0. The paired change relative to base on mutually valid plays was 0.34202958458096266 EP.
 
-The earlier full-view adapter lost much of its initial advantage on additional plays. We kept both earlier evaluations and both scripted controls in the manifest. The headline uses fresh families. Both policies see the same coaching note when pressure is high. The earlier unassisted comparison uses different families, so changes between sets cannot be attributed to coaching alone.
-
-Holding the trained release times fixed, choosing the widest receiver scored 0.4095311165280822 EP. See the README for the paired uncertainty analysis.
+We used Halo group-relative advantages to update the WAIT versus THROW decision, plus a pressure classification loss. All models saw the same pressure label. The earlier coached scores come from different families. All trials and controls are in the manifest.
 
 ## How to reproduce
 
-Run from the repository root in the Halo 1.3.0 Hopper image on one H200.
+Run in the pinned Halo Hopper image on one H200. See competition/pocket/README.md for the two-stage training recipe.
 
 ```sh
-bash competition/pocket/compare.sh /tmp/pocket-comparison saarbh/pocket-read-qwen-pressure-2026
+bash competition/pocket/blind.sh /tmp/blind saarbh/pocket-read-qwen-pressure-2026 saarbh/pocket-read-qwen-balanced-2026
 ```
-
-The comparison uses the same three seeds, greedy decoding and episode order for each side. See competition/pocket/README.md for the training recipe.
 
 ## What it builds on
 

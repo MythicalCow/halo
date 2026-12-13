@@ -1,0 +1,41 @@
+{
+  "base": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "adapter": "saarbh/pocket-read-qwen-rush-2026",
+  "per_seed": [
+    {
+      "seed": 634217,
+      "plays": 128,
+      "ep": 0.45895576796660836,
+      "valid": 1,
+      "sack": 0,
+      "waits": 1,
+      "both_threw": 64,
+      "same_receiver": 40,
+      "consistent_pair_rate": 0.625
+    },
+    {
+      "seed": 735029,
+      "plays": 128,
+      "ep": 0.468159030253146,
+      "valid": 1,
+      "sack": 0,
+      "waits": 1,
+      "both_threw": 64,
+      "same_receiver": 46,
+      "consistent_pair_rate": 0.71875
+    },
+    {
+      "seed": 846137,
+      "plays": 128,
+      "ep": 0.489356941267966,
+      "valid": 1,
+      "sack": 0,
+      "waits": 1,
+      "both_threw": 64,
+      "same_receiver": 44,
+      "consistent_pair_rate": 0.6875
+    }
+  ],
+  "mean_ep": 0.4721572464959068
+}

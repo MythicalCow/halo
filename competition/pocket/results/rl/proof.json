@@ -1,0 +1,11 @@
+{
+  "id": "6b1df8ee83f78225c4a1f294",
+  "model": "saarbh/pocket-read-qwen-rush-2026",
+  "revision": "609ad11f0ece4c0555f663e44548930abf185f46",
+  "hardware": "h200",
+  "duration_seconds": 343.692,
+  "command_seconds": [
+    117.953,
+    207.103
+  ]
+}

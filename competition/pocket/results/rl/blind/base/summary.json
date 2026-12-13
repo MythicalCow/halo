@@ -1,0 +1,41 @@
+{
+  "base": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "adapter": null,
+  "per_seed": [
+    {
+      "seed": 634217,
+      "plays": 128,
+      "ep": -0.9602411303295828,
+      "valid": 0.921875,
+      "sack": 0,
+      "waits": 0,
+      "both_threw": 54,
+      "same_receiver": 18,
+      "consistent_pair_rate": 0.28125
+    },
+    {
+      "seed": 735029,
+      "plays": 128,
+      "ep": -0.8589090551240767,
+      "valid": 0.921875,
+      "sack": 0,
+      "waits": 0,
+      "both_threw": 56,
+      "same_receiver": 18,
+      "consistent_pair_rate": 0.28125
+    },
+    {
+      "seed": 846137,
+      "plays": 128,
+      "ep": -0.6348921564805751,
+      "valid": 0.9375,
+      "sack": 0,
+      "waits": 0,
+      "both_threw": 56,
+      "same_receiver": 20,
+      "consistent_pair_rate": 0.3125
+    }
+  ],
+  "mean_ep": -0.8180141139780782
+}
