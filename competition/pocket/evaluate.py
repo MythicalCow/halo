@@ -12,8 +12,8 @@ from peft import PeftModel
 from score import metrics, play_batch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-BASE = "Qwen/Qwen3-4B-Instruct-2507"
-REV = "cdbee75f17c01a7cc42f958dc650907174af0554"
+BASE = "google/gemma-4-E2B-it"
+REV = "4adf15748de9e1a0097b6274cee9c15836c41c37"
 
 
 def main():
@@ -35,7 +35,11 @@ def main():
     if tok.pad_token_id is None:
         tok.pad_token = tok.eos_token
     model = AutoModelForCausalLM.from_pretrained(
-        args.base, revision=args.revision, dtype=torch.bfloat16, device_map={"": "cuda:0"}, attn_implementation="sdpa"
+        args.base,
+        revision=args.revision,
+        dtype=torch.bfloat16,
+        device_map={"": "cuda:0"},
+        attn_implementation={"": "sdpa", "text_config": "sdpa", "vision_config": "sdpa", "audio_config": "eager"},
     )
     if args.adapter:
         model = PeftModel.from_pretrained(model, args.adapter)

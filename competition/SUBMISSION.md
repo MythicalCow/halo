@@ -2,9 +2,9 @@
 
 ## Track
 
-- ft-hf · Qwen/Qwen3-4B-Instruct-2507
+- ft-gemma · google/gemma-4-E2B-it
 - Team lead @MythicalCow
-- Planned public branch pocket-read-ft-hf
+- Planned public branch pocket-read-ft-gemma
 - Compute via Hugging Face Jobs. No additional partner tracks.
 
 ## What changed and why
@@ -20,14 +20,14 @@ Training and matched evaluation pending. No performance claim.
 Run from the repository root in the Halo 1.3.0 Hopper image on one H200.
 
 ```sh
-bash competition/pocket/compare.sh /tmp/pocket-comparison saarbh/pocket-read-qwen3-halo-2026
+bash competition/pocket/compare.sh /tmp/pocket-comparison saarbh/pocket-read-gemma4-halo-2026
 ```
 
 The comparison uses the same three seeds, greedy decoding and episode order for each side. See competition/pocket/README.md for the training recipe.
 
 ## What it builds on
 
-Team project Pocket Read, Qwen/Qwen3-4B-Instruct-2507, nflverse / nflfastR aggregates and Pezeshkpour and Hruschka on option-order sensitivity. Links are in the manifest.
+Team project Pocket Read, google/gemma-4-E2B-it, nflverse / nflfastR aggregates and Pezeshkpour and Hruschka on option-order sensitivity. Links are in the manifest.
 
 ## Limits
 
