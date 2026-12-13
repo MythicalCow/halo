@@ -115,6 +115,11 @@ def main():
         ({"seed": seed, "play": p, "rotated": q} for seed in EVAL_SEEDS for p, q in evaluation(seed)),
     )
 
+    write(
+        args.output / "replication.jsonl",
+        ({"seed": seed, "play": p, "rotated": q} for seed in (78233, 96739, 116531) for p, q in evaluation(seed, 40)),
+    )
+
 
 if __name__ == "__main__":
     main()

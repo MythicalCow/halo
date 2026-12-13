@@ -1,0 +1,447 @@
+{
+  "summary": {
+    "seed": 29117,
+    "plays": 48,
+    "ep": 0.2029118681768806,
+    "valid": 1,
+    "sack": 0,
+    "waits": 0,
+    "both_threw": 24,
+    "same_receiver": 8,
+    "consistent_pair_rate": 0.3333333333333333
+  },
+  "rows": [
+    {
+      "actions": [
+        "THROW D"
+      ],
+      "utility": 0.14915023786305664,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.1042560922960172,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW D"
+      ],
+      "utility": 0.14915023786305664,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.1042560922960172,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": -0.16162817243618066,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW E"
+      ],
+      "utility": -0.16162817243618066,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": -0.16162817243618066,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW E"
+      ],
+      "utility": -0.16162817243618066,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.20615558425251357,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW D"
+      ],
+      "utility": 0.247267836874683,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.20615558425251357,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW D"
+      ],
+      "utility": 0.247267836874683,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": 0.2831589045590732,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": 0.0968421612421313,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": 0.2831589045590732,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": 0.0968421612421313,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.3175437709179978,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.454817501509186,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.3175437709179978,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.454817501509186,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": 0.1993927467583425,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW E"
+      ],
+      "utility": 0.1993927467583425,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": 0.1993927467583425,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW E"
+      ],
+      "utility": 0.1993927467583425,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.4211076460715768,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.37259624660859725,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.4211076460715768,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.37259624660859725,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": 0.2758893053915611,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW D"
+      ],
+      "utility": 0.2306004527167786,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": 0.2758893053915611,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW D"
+      ],
+      "utility": 0.2306004527167786,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": 0.20282278953327654,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW D"
+      ],
+      "utility": 0.20282278953327654,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": 0.20282278953327654,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW D"
+      ],
+      "utility": 0.20282278953327654,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": -0.12122449051797479,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": -0.12122449051797479,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": -0.12122449051797479,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": -0.12122449051797479,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": 0.6170719664959385,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW D"
+      ],
+      "utility": 0.34719271293387033,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW C"
+      ],
+      "utility": 0.6170719664959385,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW D"
+      ],
+      "utility": 0.34719271293387033,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.2131347820642122,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW E"
+      ],
+      "utility": 0.29437388777301354,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW B"
+      ],
+      "utility": 0.2131347820642122,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "THROW E"
+      ],
+      "utility": 0.29437388777301354,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    }
+  ]
+}

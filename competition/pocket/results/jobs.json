@@ -1,0 +1,40 @@
+{
+  "job": {
+    "id": "6b1de34dcc12545d65661094",
+    "status": "COMPLETED",
+    "flavor": "h200",
+    "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.0",
+    "duration_seconds": 583.178
+  },
+  "qeval": {
+    "id": "6b1de5a683f78225c4a1e7cb",
+    "status": "COMPLETED",
+    "flavor": "h200",
+    "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.0",
+    "duration_seconds": 249.962
+  },
+  "qextra": {
+    "id": "6b1df0c8cc12545d656616ca",
+    "status": "COMPLETED",
+    "flavor": "h200",
+    "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.0",
+    "duration_seconds": 654.36
+  },
+  "coached": {
+    "id": "6b1df48383f78225c4a1f084",
+    "status": "COMPLETED",
+    "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.0",
+    "flavor": "h200",
+    "duration_seconds": 220.966,
+    "comparison_seconds": 216.438
+  },
+  "confirmation": {
+    "id": "6b1df27a83f78225c4a1ef9d",
+    "status": "COMPLETED",
+    "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.0",
+    "flavor": "h200",
+    "duration_seconds": 510.24,
+    "training_seconds": 298.727,
+    "comparison_seconds": 199.355
+  }
+}

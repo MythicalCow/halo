@@ -26,6 +26,7 @@ def check(root):
         for play in worlds:
             for variant in (play, rotate(play, i)):
                 openings.add(FootballEnv(variant).reset())
+    primary, keys = set(), set()
     n = 0
     with (root / "eval.jsonl").open() as f:
         expected = ({"seed": seed, "play": p, "rotated": q} for seed in EVAL_SEEDS for p, q in evaluation(seed))
@@ -37,7 +38,29 @@ def check(root):
                 if p["fingerprint"] in fingerprints or FootballEnv(p).reset() in openings:
                     raise ValueError("evaluation overlap")
                 n += 1
-    return {"training_families": len(fingerprints), "eval_episodes": n, "overlap": 0}
+                primary.add(FootballEnv(p).reset())
+                keys.add(p["fingerprint"])
+    openings.update(primary)
+    fingerprints.update(keys)
+    extra = 0
+    with (root / "replication.jsonl").open() as f:
+        expected = (
+            {"seed": seed, "play": p, "rotated": q} for seed in (78233, 96739, 116531) for p, q in evaluation(seed, 40)
+        )
+        for line, row in zip(f, expected, strict=True):
+            if json.loads(line) != json.loads(json.dumps(row)):
+                raise ValueError("evaluation drift")
+            for key in ("play", "rotated"):
+                p = row[key]
+                if p["fingerprint"] in fingerprints or FootballEnv(p).reset() in openings:
+                    raise ValueError("evaluation overlap")
+                extra += 1
+    return {
+        "training_families": len(fingerprints - keys),
+        "replication_episodes": extra,
+        "eval_episodes": n,
+        "overlap": 0,
+    }
 
 
 if __name__ == "__main__":

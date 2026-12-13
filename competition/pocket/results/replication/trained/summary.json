@@ -1,0 +1,41 @@
+{
+  "base": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "adapter": "saarbh/pocket-read-qwen3-halo-2026",
+  "per_seed": [
+    {
+      "seed": 78233,
+      "plays": 160,
+      "ep": 0.21747461636546553,
+      "valid": 1,
+      "sack": 0.2625,
+      "waits": 5.55625,
+      "both_threw": 56,
+      "same_receiver": 50,
+      "consistent_pair_rate": 0.6125
+    },
+    {
+      "seed": 96739,
+      "plays": 160,
+      "ep": 0.13763963390988443,
+      "valid": 1,
+      "sack": 0.26875,
+      "waits": 5.34375,
+      "both_threw": 57,
+      "same_receiver": 53,
+      "consistent_pair_rate": 0.6625
+    },
+    {
+      "seed": 116531,
+      "plays": 160,
+      "ep": 0.1765655368554315,
+      "valid": 1,
+      "sack": 0.24375,
+      "waits": 5.375,
+      "both_threw": 59,
+      "same_receiver": 57,
+      "consistent_pair_rate": 0.6875
+    }
+  ],
+  "mean_ep": 0.17722659571026048
+}

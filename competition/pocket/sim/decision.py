@@ -113,11 +113,21 @@ def _compact(v, initial=False):
         lines.append(
             f"{r['letter']} {r['route']} {r['stage']} | {r['y']:.1f} | {r['sep']:.1f} | {slope:+.1f} | {d['id']} {'deep' if d['y'] > r['y'] else 'under'}"
         )
+    danger = "HOT" if v["pressure"] >= 0.4 else "STABLE"
+    lines.append(f"Pocket {danger} | elapsed {v['t']:.1f}s")
     lines.append("Reply with ACTION: followed by one of [" + " | ".join(v["legal_actions"]) + "]")
     return "\n".join(lines)
 
 
 def render(v, initial=False, mode="full"):
+    if mode == "coach":
+        report = _compact(v, initial)
+        if v["pressure"] >= 0.4:
+            return (
+                report
+                + "\nCoach: HOT rush. Throw now to avoid a sack. Reply with ACTION: THROW and a legal target letter."
+            )
+        return report
     if mode == "compact":
         return _compact(v, initial)
     if mode != "full":

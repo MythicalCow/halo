@@ -2,7 +2,7 @@
 
 import logging
 
-from data import EVAL_SEEDS, evaluation
+from pressure import coached
 from sim.env import FootballEnv
 
 from halo.environments.environment_base import EnvironmentBase
@@ -44,31 +44,30 @@ def main():
     n = 0
     outcomes = set()
     try:
-        for seed in EVAL_SEEDS:
-            for left, right in evaluation(seed):
-                for play in [left, right]:
-                    local = FootballEnv(play)
-                    prompt = local.reset()
-                    ids, steps = adapter.reset([prompt], [{"play": play}])
-                    step = steps[0]
-                    while not local.done:
-                        if step.observation[-1]["content"] != prompt:
-                            raise ValueError("observation mismatch")
-                        view = local.view()
-                        action = (
-                            "INVALID"
-                            if n % 7 == 0
-                            else ("WAIT" if view["can_wait"] and n % 3 else view["legal_actions"][-1])
-                        )
-                        prompt, _, done, info = local.step(action)
-                        step = adapter.step(ids, [action])[0]
-                        if done != step.done or step.truncated or step.reward != 0.0:
-                            raise ValueError("transition mismatch")
-                    if abs(step.trajectory.total_reward - local.reward) > 1e-8:
-                        raise ValueError("reward mismatch")
-                    outcomes.add(info["outcome"])
-                    adapter.cleanup(ids)
-                    n += 1
+        for row in coached():
+            for play in (row["play"], row["rotated"]):
+                local = FootballEnv(play)
+                prompt = local.reset()
+                ids, steps = adapter.reset([prompt], [{"play": play}])
+                step = steps[0]
+                while not local.done:
+                    if step.observation[-1]["content"] != prompt:
+                        raise ValueError("observation mismatch")
+                    view = local.view()
+                    action = (
+                        "INVALID"
+                        if n % 7 == 0
+                        else ("WAIT" if view["can_wait"] and n % 3 else view["legal_actions"][-1])
+                    )
+                    prompt, _, done, info = local.step(action)
+                    step = adapter.step(ids, [action])[0]
+                    if done != step.done or step.truncated or step.reward != 0.0:
+                        raise ValueError("transition mismatch")
+                if abs(step.trajectory.total_reward - local.reward) > 1e-8:
+                    raise ValueError("reward mismatch")
+                outcomes.add(info["outcome"])
+                adapter.cleanup(ids)
+                n += 1
     finally:
         adapter.close()
     if outcomes != {"throw", "sack", "invalid"}:

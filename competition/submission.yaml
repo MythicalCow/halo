@@ -6,21 +6,75 @@ description: Post-train a quarterback on observation-conditioned plans paired ac
   timing and target choices on unseen simulated plays.
 base_commit: d18283633f241412d888c2d9a3c3858698be38bd
 run:
-  command: bash competition/pocket/compare.sh /tmp/pocket-comparison saarbh/pocket-read-qwen3-halo-2026
+  command: bash competition/pocket/compare.sh /tmp/pocket-comparison saarbh/pocket-read-qwen-pressure-2026
   config: competition/pocket/qwen.yaml
   gpus: 1
   hardware: H200
-  minutes: null
+  minutes: 3.6073
 result:
   metric: Mean expected points gained per play including invalid actions
   unit: EP/play
-  baseline: null
-  value: null
-  repeats: null
-  seed: null
-  conditions: Greedy, 32 new tokens per action, batch 8, up to seven turns. Paired seeds 14371, 29117 and 44839. Invalid output
-    earns -14 EP.
-  points: []
+  baseline: -0.4122404207767833
+  value: 0.5255413960366793
+  repeats: 3
+  seed: 8201
+  conditions: Same advisory throw cue at visible pressure >= 0.4. Greedy, 32 new tokens per action, batch 8, up to seven turns.
+    Paired seeds 324181, 450797 and 561019. Invalid output earns -14 EP.
+  points:
+  - label: Coached 324181
+    baseline: -0.18979794742642217
+    value: 0.5335834500675222
+  - label: Coached 450797
+    baseline: -0.8703200247005567
+    value: 0.4963674996356867
+  - label: Coached 561019
+    baseline: -0.17660329020337104
+    value: 0.5466732384068289
+  - label: Unassisted 178021
+    baseline: -0.6667357743860118
+    value: 0.17280960794549813
+  - label: Unassisted 210967
+    baseline: -0.8675364104063927
+    value: 0.055332379429750125
+  - label: Unassisted 253067
+    baseline: -1.1796823331546984
+    value: 0.41218540864704534
+  - label: Original 14371
+    baseline: 0.2048581403853026
+    value: 0.30263913012110566
+  - label: Original 29117
+    baseline: 0.2029118681768806
+    value: 0.06555932709885647
+  - label: Original 44839
+    baseline: 0.12049818070645371
+    value: 0.7347616738214259
+  - label: Follow-up 78233
+    baseline: 0.2197334114818764
+    value: 0.21747461636546553
+  - label: Follow-up 96739
+    baseline: 0.09486071796261307
+    value: 0.13763963390988443
+  - label: Follow-up 116531
+    baseline: 0.12474703076009669
+    value: 0.1765655368554315
+  - label: Unassisted widest now vs delayed 178021
+    baseline: 0.23575533104216972
+    value: 0.4041767402731107
+  - label: Unassisted widest now vs delayed 210967
+    baseline: 0.27814513559834914
+    value: 0.3954298957912092
+  - label: Unassisted widest now vs delayed 253067
+    baseline: 0.22057234959948194
+    value: 0.4643978445530197
+  - label: Widest now vs delayed 324181
+    baseline: 0.28225276927159915
+    value: 0.41540738214347883
+  - label: Widest now vs delayed 450797
+    baseline: 0.2448339816224086
+    value: 0.3201724568780184
+  - label: Widest now vs delayed 561019
+    baseline: 0.2634037402685236
+    value: 0.4930135105627495
 optimization:
   category: ''
   dataset: ''
@@ -28,14 +82,14 @@ optimization:
   dataset_reason: ''
   post: ''
 finetune:
-  checkpoint: ''
+  checkpoint: saarbh/pocket-read-qwen-pressure-2026
   recipe: competition/pocket/qwen.yaml
   command: bash competition/pocket/train.sh
-  dataset: saarbh/pocket-read-halo-2026
-  dataset_code: competition/pocket/data.py
+  dataset: saarbh/pocket-read-pressure-2026
+  dataset_code: competition/pocket/pressure.py
   generated_with: []
-  eval_command: python competition/pocket/evaluate.py --out /tmp/pocket-score --adapter saarbh/pocket-read-qwen3-halo-2026
-  eval_data: https://huggingface.co/datasets/saarbh/pocket-read-halo-2026/blob/main/eval.jsonl
+  eval_command: python competition/pocket/evaluate.py --out /tmp/pocket-score --adapter saarbh/pocket-read-qwen-pressure-2026
+  eval_data: https://huggingface.co/datasets/saarbh/pocket-read-pressure-2026/blob/main/coached.jsonl
   post: ''
 partner:
   used: ''
@@ -48,12 +102,15 @@ builds_on:
 - https://github.com/nflverse/nflverse-data/releases/tag/pbp
 - https://aclanthology.org/2024.findings-naacl.130/
 writeup: ''
-artifacts: []
+artifacts:
+- competition/pocket/results
 agents:
 - name: Codex
   model: GPT-6
-notes: 'Team prior work: Pocket Read 0.7.0. Training uses Halo LoRA SFT on simulation-generated decisions. Remove --adapter
-  and its argument to evaluate the base. Training seed 8201. Private preparation only.'
-limitations: Synthetic motion and expected points, no claim of performance on actual football games. One training run. Paired
-  variants share the same family.
-extra: {"model": "Qwen/Qwen3-4B-Instruct-2507", "halo_version": "1.3.0", "training_seed": "8201"}
+notes: Pocket Read 0.7.0 is prior team work. Halo LoRA SFT. Remove --adapter and its argument to score the base. Headline
+  uses the coached comparison. Unassisted points use the same weights without a coaching note on earlier seeds. Original and
+  follow-up points use the earlier full-view adapter. Widest points compare two scripted policies. See results for job IDs
+  and actions.
+limitations: Simulated expected points. One training run per recipe, three scenario seeds. Earlier gains weakened on new families.
+  Paired variants share a family. No general capability or real-game validation.
+extra: {"model": "Qwen/Qwen3-4B-Instruct-2507", "halo_version": "1.3.0", "training_seed": "8201", "evaluation_seeds": "324181,450797,561019", "job": "6b1df48383f78225c4a1f084", "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554", "dataset_revision": "f0ce0da418b2292536604914b041bb095a8f8e0f", "original_adapter": "saarbh/pocket-read-qwen3-halo-2026", "original_dataset": "saarbh/pocket-read-halo-2026", "common_valid_delta": "0.2665000848996181", "common_valid_count": "366", "trained_sacks": "0", "base_invalid": "18", "trained_invalid": "0", "plays_per_policy": "384", "widest_delayed": "0.4095311165280822", "bootstrap_95": "[0.5170342044169731, 1.4624357338701972]", "original_data_revision": "686ea66002fb5ef57f35adcc24291ad886d9df8a", "adapter_revision": "f1217d3e4993c484f51de4b90ace0792ed909cf1", "evaluation_revision": "0b5944e8c6890f5092f65fbd32e18ca38b52edc0"}

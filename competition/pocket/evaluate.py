@@ -9,6 +9,7 @@ from statistics import mean
 import torch
 from data import EVAL_SEEDS, evaluation
 from peft import PeftModel
+from pressure import FINAL, SEEDS, compact
 from score import metrics, play_batch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
@@ -23,9 +24,13 @@ def main():
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--seed", type=int, action="append")
     ap.add_argument("--batch", type=int, default=8)
-    ap.add_argument("--families", type=int, default=12)
+    ap.add_argument("--families", type=int, default=32)
     ap.add_argument("--base", default=BASE)
     ap.add_argument("--revision", default=REV)
+    ap.add_argument("--original", action="store_true", help="Use the initial full-view experiment")
+    ap.add_argument(
+        "--unassisted", action="store_true", help="Use the earlier compact report without the coaching note"
+    )
     args = ap.parse_args()
     if args.batch < 1 or args.families < 1:
         ap.error("positive batch and families required")
@@ -55,9 +60,13 @@ def main():
         return [s.strip() for s in tok.batch_decode(outputs[:, width:], skip_special_tokens=True)]
 
     reports = []
-    for seed in args.seed or EVAL_SEEDS:
+    for seed in args.seed or (EVAL_SEEDS if args.original else (SEEDS if args.unassisted else FINAL)):
         torch.manual_seed(seed)
         plays = [p for pair in evaluation(seed, args.families) for p in pair]
+        if not args.original:
+            plays = [compact(p) for p in plays]
+            if not args.unassisted:
+                plays = [dict(p, observation_mode="coach") for p in plays]
         rows = []
         for i in range(0, len(plays), args.batch):
             rows.extend(play_batch(plays[i : i + args.batch], respond))

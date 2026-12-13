@@ -1,0 +1,41 @@
+{
+  "base": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "adapter": "saarbh/pocket-read-qwen-pressure-2026",
+  "per_seed": [
+    {
+      "seed": 178021,
+      "plays": 128,
+      "ep": 0.17280960794549813,
+      "valid": 1,
+      "sack": 0.28125,
+      "waits": 4.75,
+      "both_threw": 46,
+      "same_receiver": 40,
+      "consistent_pair_rate": 0.625
+    },
+    {
+      "seed": 210967,
+      "plays": 128,
+      "ep": 0.055332379429750125,
+      "valid": 1,
+      "sack": 0.3046875,
+      "waits": 4.7734375,
+      "both_threw": 44,
+      "same_receiver": 35,
+      "consistent_pair_rate": 0.546875
+    },
+    {
+      "seed": 253067,
+      "plays": 128,
+      "ep": 0.41218540864704534,
+      "valid": 1,
+      "sack": 0.1328125,
+      "waits": 4.9609375,
+      "both_threw": 55,
+      "same_receiver": 41,
+      "consistent_pair_rate": 0.640625
+    }
+  ],
+  "mean_ep": 0.21344246534076453
+}
