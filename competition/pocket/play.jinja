@@ -1,0 +1,1 @@
+{% for m in messages %}{% if m.role == 'user' %}<|message_user|><|content_text|>{{ m.content }}<|end_message|>{% else %}<|message_model|><|content_text|>{{ m.content }}<|content_model_end_sampling|>{% endif %}{% endfor %}{% if add_generation_prompt %}<|message_model|><|content_text|>{% endif %}
