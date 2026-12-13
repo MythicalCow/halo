@@ -9,16 +9,25 @@ run:
   hardware: H200
   gpus: 1
   config: competition/pocket/fit.yaml
-  minutes: null
+  minutes: 4.866666666666666
 result:
   metric: Mean expected points gained per play including invalid actions
   unit: EP/play
-  baseline: null
-  value: null
-  repeats: null
+  baseline: -11.578881812277858
+  value: 0.6017536744172534
+  repeats: 3
   seed: 8201
   conditions: Three fixed seeds, 48 families each, four plays per family, greedy decoding, batch 8.
-  points: []
+  points:
+  - label: Pressure 1900813
+    baseline: -11.614539303328122
+    value: 0.5646427306921736
+  - label: Pressure 1902079
+    baseline: -11.113741936930703
+    value: 0.5075110585294078
+  - label: Pressure 1903519
+    baseline: -12.00836419657475
+    value: 0.7331072340301787
 optimization:
   category: ''
   dataset: ''
@@ -32,8 +41,7 @@ finetune:
   dataset: saarbh/pocket-read-pressure-2026
   dataset_code: competition/pocket/pressure.py
   generated_with: []
-  eval_command: python competition/pocket/evaluate.py --unassisted --seed 1900813 --seed 1902079 --seed 1903519 --families 48 --batch 8 --out /tmp/score --adapter
-    saarbh/pocket-read-mistral-pilot-2026
+  eval_command: python competition/pocket/evaluate.py --unassisted --seed 1900813 --seed 1902079 --seed 1903519 --families 48 --batch 8 --out /tmp/score --adapter saarbh/pocket-read-mistral-pilot-2026
   eval_data: https://huggingface.co/datasets/saarbh/pocket-read-receiver-2026/blob/main/confirmation.jsonl
   post: ''
 partner:
@@ -52,8 +60,6 @@ artifacts:
 agents:
 - name: Codex
   model: GPT-6
-notes: Private pilot pending evaluation.
-limitations: Simulation only. One training seed. Pressure is visible.
-extra:
-  model: mistralai/Mistral-7B-Instruct-v0.3
-  base_revision: c170c708c41dac9275d15a8fff4eca08d52bab71
+notes: Scores include a penalty of 14 expected points for malformed decisions. The paired interval resamples play families. Remove --adapter and its argument for the base.
+limitations: Synthetic environment, pressure indicator visible, one training seed. The held-out panel was used for previous model families. No general reasoning or real football conclusion.
+extra: {"model": "mistralai/Mistral-7B-Instruct-v0.3", "base_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71", "job": "6b1e43b2cc12545d65665080", "adapter_revision": "1f92c412845066e6fbd805f34326f5b35fe3acd1", "plays": "576", "script_ep": "0.404845024335623", "valid_pairs": "98", "valid_delta": "0.43211166194746004", "interval": "[11.523033126709562, 12.80119957128357]", "base_invalid": "478", "trained_invalid": "0", "trained_sacks": "0", "seed_wins": "3"}

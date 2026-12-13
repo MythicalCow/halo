@@ -1,0 +1,2181 @@
+{
+  "summary": {
+    "seed": 1903519,
+    "plays": 192,
+    "ep": -12.00836419657475,
+    "valid": 0.140625,
+    "sack": 0.020833333333333332,
+    "waits": 2.3020833333333335,
+    "both_threw": 3,
+    "same_receiver": 3,
+    "consistent_pair_rate": 0.03125
+  },
+  "rows": [
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Go stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Out stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Go stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Out stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW A (Slant to LCB)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (Swing stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Slant stem to RCB deep)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "3 decisions left\nTHROW C (Swing stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW C (Dig break)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "3 decisions left\nTHROW C (Swing stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW C (Dig break)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW B (Swing stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW B (Go stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Swing stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW D (Dig stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (THROW C)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 0.8190982841555987,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (Seam stem | 4.6 | 6.6 | +0.0 | FS deep)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Seam stem to LE under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C"
+      ],
+      "utility": 0.5002759425756773,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (D Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (C Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (THROW Go stem to LCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "1.5s has passed, and the pocket is stable. The receivers are well-spaced, with the closest defender being the Will lineback"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Go stem to RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW C (Go stem to LCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW B (Go stem to RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Go stem to RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Go stem to RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Out stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Out stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Out stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Slant stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (NB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW A (WAIT if the route develops further)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 1.320855051022293,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Go stem to RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW B (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (Flat stem to LE under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Go stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Go stem to RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW A (Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (RE under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Post stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 0.815448351429906,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 0.815448351429906,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 0.2604142941467211,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 0.235515934099233,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (C Dig stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Drag stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (C Dig stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (WAIT if the LCB under coverage moves closer or if there's a better option that develops)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 0.3639702600533239,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Go stem to RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (NB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW A (WAIT if routes are not fully developed at t=1.5s)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW B (Flat settled)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. If the pocket remains stable for another 0.5 seconds, consider THROW A (Slant stem) to the MIKE deep defender,"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW A"
+      ],
+      "utility": 0.3502699416792039,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 6
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW B (Slant stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: THROW C (Curl stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E (Curl)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C (Curl stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E (Curl)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C"
+      ],
+      "utility": 0.4514138518907025,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW A (Go stem to RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Drag stem to LCB deep)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW A (Go stem to RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Sail stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Sail stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 4
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Sail stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Sail stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Drag stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (Drag stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW A (Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Flat settled to LE under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D"
+      ],
+      "utility": 0.36956128200082894,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Flat settled)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D"
+      ],
+      "utility": 0.36956128200082894,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Out stem to NB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (To the NB under route)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (Target route E: Post stem, depth 4.6 yds, gap 4.1 yds, trend +9.1"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "THROW C (Target RE under with Post stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 1
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW B (Swing stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "1. Analyze the routes and their trends:\n\t* A Swing (LE deep): Moving away from the QB, trending neg"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 1
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW B (Swing stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "1. Analyze the routes and their trends:\n\t* A Swing (LE deep): Moving away from the QB, trending neg"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 1
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Go stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW B (Hitch settled)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Go stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Flat settled)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. Check the coverage of the defense. If the safety (FS) is deep, it might be a good idea to target the seam route (E)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW B (Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Flat settled to RE under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Go stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Drag stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW A"
+      ],
+      "utility": 0.7508546618931708,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 0.4837982454728098,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW A"
+      ],
+      "utility": 0.4837982454728098,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 0.020566413544690798,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C"
+      ],
+      "utility": 0.020566413544690798,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": -0.12616187594608474,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C"
+      ],
+      "utility": -0.12616187594608474,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Go stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "1. Analyze the routes and the pocket stability:\n\t* The corner (A) and flat (B) routes are both under-coverage"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 1
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Go stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "1. Analyze the routes and the pocket stability:\n\t* The corner (A) and flat (B) routes are both under-coverage"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 1
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "1. Analyze the routes and their trends:\n\t* A Hitch stem: The nearest defender (NB) is deep, and the"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 1
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "1. Analyze the routes and their trends:\n\t* A Hitch stem: The nearest defender (NB) is deep, and the"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 1
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Seam stem to NB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (NB under Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW B (Curl break)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (NB under Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Seam stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Sit stem to LE under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW A (Drag stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW C (Slant stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 0.3735815297536216,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW C (Slant stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Go stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW C (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Flat settled)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: THROW C (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (Swing stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Seam stem to LE under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Slant stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Slant stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Slant stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW C (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW A (Slant stem to RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: THROW C (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 0.290843871515686,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Go stem to LCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW C (Corner stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW D (Go stem to LCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Go stem to LCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT"
+      ],
+      "utility": -1.469920409922946,
+      "outcome": "sack",
+      "receiver": null,
+      "waits": 4
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT"
+      ],
+      "utility": -1.469920409922946,
+      "outcome": "sack",
+      "receiver": null,
+      "waits": 4
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT"
+      ],
+      "utility": -1.469920409922946,
+      "outcome": "sack",
+      "receiver": null,
+      "waits": 4
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (LE under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW A (Dig stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Go stem to RCB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Swing stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW D (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Drag stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Sit settled)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 4
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Go stem to NB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Go stem to NB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW B (Dig stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW E (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW B (Flat settled)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW A (Go stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW A (Slant break)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW D (Slant break)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: THROW E (Flat stem | -1.3 | 7.0 | +1.6 | LE deep)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT"
+      ],
+      "utility": -0.8547779907513355,
+      "outcome": "sack",
+      "receiver": null,
+      "waits": 4
+    },
+    {
+      "actions": [
+        "ACTION: THROW E (Flat stem | -1.3 | 7.0 | +1.6 | LE deep)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Dig stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (THROW C)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 0.5524447093461575,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (THROW Seam stem to NB under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B"
+      ],
+      "utility": 0.26265031303238623,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Flat settled)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW B (Go stem) to the LCB under. This route has the most favorable gap (1.8 yards) and trend (-"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW C (Flat stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Slant stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "1. THROW B (Flat stem | 0.2 | 8.4 | +4.5 | LE under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 1
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "THROW B (Slant stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "WAIT",
+        "1. THROW B (Flat stem | 0.2 | 8.4 | +4.5 | LE under)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 1
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW B (Drag stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Drag stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "THROW B (Drag stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 3
+    },
+    {
+      "actions": [
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "WAIT",
+        "1. THROW A (Drag stem)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 5
+    }
+  ]
+}

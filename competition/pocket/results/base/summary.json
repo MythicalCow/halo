@@ -1,0 +1,41 @@
+{
+  "base": "mistralai/Mistral-7B-Instruct-v0.3",
+  "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "adapter": null,
+  "per_seed": [
+    {
+      "seed": 1900813,
+      "plays": 192,
+      "ep": -11.614539303328122,
+      "valid": 0.16666666666666666,
+      "sack": 0.020833333333333332,
+      "waits": 2.3020833333333335,
+      "both_threw": 8,
+      "same_receiver": 2,
+      "consistent_pair_rate": 0.020833333333333332
+    },
+    {
+      "seed": 1902079,
+      "plays": 192,
+      "ep": -11.113741936930703,
+      "valid": 0.203125,
+      "sack": 0.03125,
+      "waits": 2.359375,
+      "both_threw": 6,
+      "same_receiver": 2,
+      "consistent_pair_rate": 0.020833333333333332
+    },
+    {
+      "seed": 1903519,
+      "plays": 192,
+      "ep": -12.00836419657475,
+      "valid": 0.140625,
+      "sack": 0.020833333333333332,
+      "waits": 2.3020833333333335,
+      "both_threw": 3,
+      "same_receiver": 3,
+      "consistent_pair_rate": 0.03125
+    }
+  ],
+  "mean_ep": -11.578881812277858
+}

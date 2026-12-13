@@ -1,0 +1,41 @@
+{
+  "base": "mistralai/Mistral-7B-Instruct-v0.3",
+  "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "adapter": "saarbh/pocket-read-mistral-pilot-2026",
+  "per_seed": [
+    {
+      "seed": 1900813,
+      "plays": 192,
+      "ep": 0.5646427306921736,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.072916666666667,
+      "both_threw": 96,
+      "same_receiver": 81,
+      "consistent_pair_rate": 0.8333333333333334
+    },
+    {
+      "seed": 1902079,
+      "plays": 192,
+      "ep": 0.5075110585294078,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.442708333333333,
+      "both_threw": 96,
+      "same_receiver": 80,
+      "consistent_pair_rate": 0.75
+    },
+    {
+      "seed": 1903519,
+      "plays": 192,
+      "ep": 0.7331072340301787,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.46875,
+      "both_threw": 96,
+      "same_receiver": 83,
+      "consistent_pair_rate": 0.8020833333333334
+    }
+  ],
+  "mean_ep": 0.6017536744172534
+}
