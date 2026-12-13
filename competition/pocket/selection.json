@@ -1,0 +1,12 @@
+{
+  "qwen": {
+    "adapter": "saarbh/pocket-read-qwen-balanced-2026",
+    "revision": "a87a5236eb6fdcd984c854dc48a91c50b0a48f25",
+    "decision_hash": "c89c8b79a0f41c142fd68f0fda4bb757c81047783bc8f4f3cad1dd4336689a28"
+  },
+  "gemma": {
+    "adapter": "saarbh/pocket-read-gemma-receiver-2026",
+    "revision": "060bc7f51187a2f7dddb9e0ffb6eac23c458fd2f",
+    "decision_hash": "8d942340444128228c8c13686f72ca4f10aecca967ff53f2e4c989cebe05c533"
+  }
+}
