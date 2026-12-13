@@ -1,0 +1,40 @@
+{
+  "incumbent": {
+    "plays": 288,
+    "ep": 0.5109363687948686,
+    "valid": 1,
+    "sack": 0,
+    "waits": 4.621527777777778,
+    "both_threw": 144,
+    "same_receiver": 105,
+    "consistent_pair_rate": 0.6805555555555556,
+    "valid_only_ep": 0.5109363687948686,
+    "invalid_count": 0,
+    "sacks": 0
+  },
+  "candidate": {
+    "plays": 288,
+    "ep": 0.5438247064803828,
+    "valid": 1,
+    "sack": 0,
+    "waits": 4.479166666666667,
+    "both_threw": 144,
+    "same_receiver": 118,
+    "consistent_pair_rate": 0.75,
+    "valid_only_ep": 0.5438247064803828,
+    "invalid_count": 0,
+    "sacks": 0
+  },
+  "paired": {
+    "delta": 0.032888337685514225,
+    "interval": [
+      -0.0012351500213175794,
+      0.06714571513172406
+    ],
+    "valid_delta": 0.032888337685514225,
+    "valid_pairs": 288,
+    "reserved_delta": 0.032177763740929954
+  },
+  "seed_wins": 3,
+  "promote": true
+}

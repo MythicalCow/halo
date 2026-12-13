@@ -1,0 +1,1332 @@
+{
+  "summary": {
+    "seed": 1009003,
+    "plays": 96,
+    "ep": 0.392060081261181,
+    "valid": 1,
+    "sack": 0,
+    "waits": 4.71875,
+    "both_threw": 48,
+    "same_receiver": 39,
+    "consistent_pair_rate": 0.7291666666666666
+  },
+  "rows": [
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.7178113665879853,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW D"
+      ],
+      "utility": 0.7178113665879853,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 1.0627113174452376,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW D"
+      ],
+      "utility": 1.0627113174452376,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.26709802916054703,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW D"
+      ],
+      "utility": 0.26709802916054703,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.26709802916054703,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW D"
+      ],
+      "utility": 0.26709802916054703,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 1.2542214502308175,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 1.2542214502308175,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 0.8674293220216514,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.8674293220216514,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": -0.48822946153335095,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": -0.48822946153335095,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": -0.8414227719372767,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 6
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": -0.7656674754413215,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.332873692118383,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.6129160220090608,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.3566098936141924,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.3566098936141924,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": -0.049867903868885954,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": -0.049867903868885954,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": -0.11911474130220301,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": -0.11911474130220301,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": -0.6434790481607204,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": -1.1230745583490753,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": -0.5835480299648754,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": -1.1230745583490753,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.4182431461722462,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.4182431461722462,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 1.4833191793396536,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 1.4833191793396536,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.1802864572351297,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 6
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 0.6876778863988845,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.4289877250626555,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 6
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 0.4289877250626555,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 6
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.9060139499203017,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.25360308490498173,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.9354132287197294,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.3600947016009166,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 1.2493457427149606,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 1.2493457427149606,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.7316271691937057,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.7316271691937057,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.3188815714594124,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 0.3188815714594124,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.3188815714594124,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 0.3188815714594124,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 0.33929234290319,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.33929234290319,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 0.23619181225386887,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.23619181225386887,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 0.48746615092497914,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.29325963970015656,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.33371999489886683,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.29325963970015656,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.06060145156261432,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.06060145156261432,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.11682407187651567,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.11682407187651567,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.40027639861751707,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.40027639861751707,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.8432277518818829,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.8432277518818829,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 3
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": -0.5354821734784095,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": -0.5354821734784095,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": -0.36038536644920016,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": -0.36038536644920016,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": -0.17614809899262285,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 6
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 0.006495222515458976,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": -0.11529271360337134,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 6
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.11108705592708634,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 1.5212092966800665,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 1.5212092966800665,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.4342532160252186,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 0.4342532160252186,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 1.5714928623944604,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.32983352530832244,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 1.5714928623944604,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 1.5132971394766597,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 6
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.047166449570152924,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.047166449570152924,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.22382036834808594,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.22382036834808594,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.9707293403091075,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 4
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 0.9707293403091075,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 4
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": -0.22715880312108233,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": -0.22715880312108233,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW D"
+      ],
+      "utility": 0.23726791856739893,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.23726791856739893,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW D"
+      ],
+      "utility": 0.26333245167312225,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.26333245167312225,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 5
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 1.3518609045519931,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 4
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW D"
+      ],
+      "utility": 1.3518609045519931,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 4
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 1.1065151311712333,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 4
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW D"
+      ],
+      "utility": 1.1065151311712333,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 4
+    }
+  ]
+}

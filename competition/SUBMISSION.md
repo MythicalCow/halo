@@ -9,20 +9,18 @@
 
 ## What changed and why
 
-Our first adapter waited through contact. We shortened the report and taught earlier releases under pressure. We trained a language model to decide whether to wait or pass in a simulated pocket. A planner averages across defenses that look identical to the quarterback. For each training dialogue we rotate the target letters and replay the same physical decision, so learning one letter is unreliable. Evaluation changes the defensive rotation and target letters while keeping the opening formation fixed.
+A quarterback must decide when to release and whom to target under changing coverage. We trained with Halo supervised imitation and group-relative timing rewards, then tested a receiver update against the timing adapter. We promoted the receiver candidate under the frozen development rule. The final comparison uses new families and identical unassisted reports with current pressure visible.
 
 ## Result
 
-On fresh plays without coaching, the base scored 0.36713582921515003 EP per play, the supervised adapter scored 0.4199241072373616 and the balanced adapter scored 0.5429629322425704. Sacks fell from 44 to 0 relative to supervised training. The base made 0 invalid decisions and the balanced adapter made 0. The paired change relative to base on mutually valid plays was 0.1758271030274204 EP.
-
-We used Halo group-relative advantages to update the WAIT versus THROW decision, plus a pressure classification loss. All models saw the same pressure label. The earlier coached scores come from different families. All trials and controls are in the manifest.
+Across 576 simulated plays per policy, expected points gained per play went from 0.3271748058524212 to 0.5332314890721904. Invalid decisions changed from 0 to 0. On 576 mutually valid plays the change was 0.2060566832197692 EP. The selected model took 0 sacks. A scripted pressure rule scored 0.404845024335623 EP.
 
 ## How to reproduce
 
-Run in the pinned Halo Hopper image on one H200. See competition/pocket/README.md for the two-stage training recipe.
+Run in the pinned Halo Hopper image on one H200. See competition/pocket/README.md for the complete training chain and all earlier outcomes.
 
 ```sh
-bash competition/pocket/blind.sh /tmp/blind saarbh/pocket-read-gemma-pressure-2026 saarbh/pocket-read-gemma-balanced-2026
+bash competition/pocket/confirm.sh /tmp/confirmation saarbh/pocket-read-gemma-receiver-2026
 ```
 
 ## What it builds on

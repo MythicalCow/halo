@@ -1,0 +1,450 @@
+[
+  {
+    "category": "math",
+    "prompt": "What is 13 + 7? Give only the number.",
+    "answer": "20",
+    "base": "20",
+    "selected": "20"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=forest, size=small.",
+    "answer": "forest",
+    "base": "forest",
+    "selected": "forest"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert forest to uppercase. Return the result only.",
+    "answer": "FOREST",
+    "base": "FOREST",
+    "selected": "FOREST"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, forest or station? Answer with just the word.",
+    "answer": "forest",
+    "base": "forest",
+    "selected": "forest"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 16 + 8? Give only the number.",
+    "answer": "24",
+    "base": "24",
+    "selected": "24"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=copper, size=small.",
+    "answer": "copper",
+    "base": "copper",
+    "selected": "copper"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert copper to uppercase. Return the result only.",
+    "answer": "COPPER",
+    "base": "COPPER",
+    "selected": "COPPER"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, copper or cotton? Answer with just the word.",
+    "answer": "copper",
+    "base": "copper",
+    "selected": "copper"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 19 + 9? Give only the number.",
+    "answer": "28",
+    "base": "28",
+    "selected": "28"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=piano, size=small.",
+    "answer": "piano",
+    "base": "piano",
+    "selected": "piano"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert piano to uppercase. Return the result only.",
+    "answer": "PIANO",
+    "base": "PIANO",
+    "selected": "PIANO"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, piano or valley? Answer with just the word.",
+    "answer": "piano",
+    "base": "piano",
+    "selected": "piano"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 22 + 10? Give only the number.",
+    "answer": "32",
+    "base": "32",
+    "selected": "32"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=beach, size=small.",
+    "answer": "beach",
+    "base": "beach",
+    "selected": "beach"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert beach to uppercase. Return the result only.",
+    "answer": "BEACH",
+    "base": "BEACH",
+    "selected": "BEACH"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, beach or planet? Answer with just the word.",
+    "answer": "beach",
+    "base": "beach",
+    "selected": "beach"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 25 + 11? Give only the number.",
+    "answer": "36",
+    "base": "36",
+    "selected": "36"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=violet, size=small.",
+    "answer": "violet",
+    "base": "violet",
+    "selected": "violet"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert violet to uppercase. Return the result only.",
+    "answer": "VIOLET",
+    "base": "VIOLET",
+    "selected": "VIOLET"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, violet or garden? Answer with just the word.",
+    "answer": "garden",
+    "base": "garden",
+    "selected": "garden"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 28 + 12? Give only the number.",
+    "answer": "40",
+    "base": "40",
+    "selected": "40"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=orange, size=small.",
+    "answer": "orange",
+    "base": "orange",
+    "selected": "orange"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert orange to uppercase. Return the result only.",
+    "answer": "ORANGE",
+    "base": "ORANGE",
+    "selected": "ORANGE"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, orange or winter? Answer with just the word.",
+    "answer": "orange",
+    "base": "orange",
+    "selected": "orange"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 31 + 13? Give only the number.",
+    "answer": "44",
+    "base": "44",
+    "selected": "44"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=window, size=small.",
+    "answer": "window",
+    "base": "window",
+    "selected": "window"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert window to uppercase. Return the result only.",
+    "answer": "WINDOW",
+    "base": "WINDOW",
+    "selected": "WINDOW"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, window or metal? Answer with just the word.",
+    "answer": "metal",
+    "base": "metal",
+    "selected": "metal"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 34 + 14? Give only the number.",
+    "answer": "48",
+    "base": "48",
+    "selected": "48"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=station, size=small.",
+    "answer": "station",
+    "base": "station",
+    "selected": "station"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert station to uppercase. Return the result only.",
+    "answer": "STATION",
+    "base": "STATION",
+    "selected": "STATION"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, station or river? Answer with just the word.",
+    "answer": "river",
+    "base": "river",
+    "selected": "river"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 37 + 15? Give only the number.",
+    "answer": "52",
+    "base": "52",
+    "selected": "52"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=cotton, size=small.",
+    "answer": "cotton",
+    "base": "cotton",
+    "selected": "cotton"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert cotton to uppercase. Return the result only.",
+    "answer": "COTTON",
+    "base": "COTTON",
+    "selected": "COTTON"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, cotton or stone? Answer with just the word.",
+    "answer": "cotton",
+    "base": "cotton",
+    "selected": "cotton"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 40 + 16? Give only the number.",
+    "answer": "56",
+    "base": "56",
+    "selected": "56"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=valley, size=small.",
+    "answer": "valley",
+    "base": "valley",
+    "selected": "valley"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert valley to uppercase. Return the result only.",
+    "answer": "VALLEY",
+    "base": "VALLEY",
+    "selected": "VALLEY"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, valley or forest? Answer with just the word.",
+    "answer": "forest",
+    "base": "forest",
+    "selected": "forest"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 43 + 17? Give only the number.",
+    "answer": "60",
+    "base": "60",
+    "selected": "60"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=planet, size=small.",
+    "answer": "planet",
+    "base": "planet",
+    "selected": "planet"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert planet to uppercase. Return the result only.",
+    "answer": "PLANET",
+    "base": "PLANET",
+    "selected": "PLANET"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, planet or copper? Answer with just the word.",
+    "answer": "copper",
+    "base": "copper",
+    "selected": "copper"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 46 + 18? Give only the number.",
+    "answer": "64",
+    "base": "64",
+    "selected": "64"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=garden, size=small.",
+    "answer": "garden",
+    "base": "garden",
+    "selected": "garden"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert garden to uppercase. Return the result only.",
+    "answer": "GARDEN",
+    "base": "GARDEN",
+    "selected": "GARDEN"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, garden or piano? Answer with just the word.",
+    "answer": "garden",
+    "base": "garden",
+    "selected": "garden"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 49 + 19? Give only the number.",
+    "answer": "68",
+    "base": "68",
+    "selected": "68"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=winter, size=small.",
+    "answer": "winter",
+    "base": "winter",
+    "selected": "winter"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert winter to uppercase. Return the result only.",
+    "answer": "WINTER",
+    "base": "WINTER",
+    "selected": "WINTER"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, winter or beach? Answer with just the word.",
+    "answer": "beach",
+    "base": "beach",
+    "selected": "beach"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 52 + 20? Give only the number.",
+    "answer": "72",
+    "base": "72",
+    "selected": "72"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=metal, size=small.",
+    "answer": "metal",
+    "base": "metal",
+    "selected": "metal"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert metal to uppercase. Return the result only.",
+    "answer": "METAL",
+    "base": "METAL",
+    "selected": "METAL"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, metal or violet? Answer with just the word.",
+    "answer": "metal",
+    "base": "metal",
+    "selected": "metal"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 55 + 21? Give only the number.",
+    "answer": "76",
+    "base": "76",
+    "selected": "76"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=river, size=small.",
+    "answer": "river",
+    "base": "river",
+    "selected": "river"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert river to uppercase. Return the result only.",
+    "answer": "RIVER",
+    "base": "RIVER",
+    "selected": "RIVER"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, river or orange? Answer with just the word.",
+    "answer": "orange",
+    "base": "orange",
+    "selected": "orange"
+  },
+  {
+    "category": "math",
+    "prompt": "What is 58 + 22? Give only the number.",
+    "answer": "80",
+    "base": "80",
+    "selected": "80"
+  },
+  {
+    "category": "extract",
+    "prompt": "Return only the value of city in this record: color=red, city=stone, size=small.",
+    "answer": "stone",
+    "base": "stone",
+    "selected": "stone"
+  },
+  {
+    "category": "case",
+    "prompt": "Convert stone to uppercase. Return the result only.",
+    "answer": "STONE",
+    "base": "STONE",
+    "selected": "STONE"
+  },
+  {
+    "category": "order",
+    "prompt": "Which word comes first alphabetically, stone or window? Answer with just the word.",
+    "answer": "stone",
+    "base": "stone",
+    "selected": "stone"
+  }
+]

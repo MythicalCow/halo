@@ -6,20 +6,20 @@ description: Train a simulated quarterback with Halo supervised learning, then o
   simulator rewards and a pressure classification loss.
 base_commit: d18283633f241412d888c2d9a3c3858698be38bd
 run:
-  command: bash competition/pocket/blind.sh /tmp/blind saarbh/pocket-read-gemma-pressure-2026 saarbh/pocket-read-gemma-balanced-2026
-  config: competition/pocket/online.py
+  command: bash competition/pocket/confirm.sh /tmp/confirmation saarbh/pocket-read-gemma-receiver-2026
+  config: competition/pocket/receiver.py
   gpus: 1
   hardware: H200
-  minutes: 2.5483333333333333
+  minutes: 1.6306
 result:
   metric: Mean expected points gained per play including invalid actions
   unit: EP/play
-  baseline: 0.36713582921515003
-  value: 0.5429629322425704
+  baseline: 0.3271748058524212
+  value: 0.5332314890721904
   repeats: 3
-  seed: 9127
-  conditions: Compact reports including visible pressure, no coaching. Greedy decoding, 32 tokens, batch 16. Seeds 634217,
-    735029, 846137. Invalid action -14 EP.
+  seed: 7193
+  conditions: Locked unassisted confirmation. Current pressure label, no coaching note. Greedy batch 32, 32 tokens per turn.
+    Seeds 1900813, 1902079, 1903519. Invalid action -14 EP.
   points:
   - label: Coached 324181
     baseline: 0.3841648350579198
@@ -111,6 +111,24 @@ result:
   - label: Uncoached balanced vs supervised 846137
     baseline: 0.5482712161521875
     value: 0.5562453508145484
+  - label: development 1009003
+    baseline: 0.392060081261181
+    value: 0.4267884935821229
+  - label: development 1009837
+    baseline: 0.5627082621451482
+    value: 0.5886837050014223
+  - label: development 1011149
+    baseline: 0.5780407629782766
+    value: 0.6160019208576033
+  - label: confirmation 1900813
+    baseline: 0.3509590920499574
+    value: 0.5144265507697958
+  - label: confirmation 1902079
+    baseline: 0.2442874237633648
+    value: 0.43647013796488626
+  - label: confirmation 1903519
+    baseline: 0.38627790174394144
+    value: 0.6487977784818891
 optimization:
   category: ''
   dataset: ''
@@ -118,15 +136,15 @@ optimization:
   dataset_reason: ''
   post: ''
 finetune:
-  checkpoint: saarbh/pocket-read-gemma-balanced-2026
-  recipe: competition/pocket/online.py
-  command: PYTHONPATH="$PWD" python competition/pocket/online.py --balanced /tmp/online
-  dataset: saarbh/pocket-read-rush-2026
-  dataset_code: competition/pocket/rush_data.py
+  checkpoint: saarbh/pocket-read-gemma-receiver-2026
+  recipe: competition/pocket/receiver.py
+  command: PYTHONPATH="$PWD" python competition/pocket/receiver.py /tmp/receiver
+  dataset: saarbh/pocket-read-receiver-2026
+  dataset_code: competition/pocket/export_receiver.py
   generated_with: []
-  eval_command: python competition/pocket/evaluate.py --unassisted --seed 634217 --seed 735029 --seed 846137 --batch 16 --out
-    /tmp/score --adapter saarbh/pocket-read-gemma-balanced-2026
-  eval_data: https://huggingface.co/datasets/saarbh/pocket-read-rush-2026/blob/main/blind.jsonl
+  eval_command: python competition/pocket/evaluate.py --unassisted --seed 1900813 --seed 1902079 --seed 1903519 --families
+    48 --batch 32 --out /tmp/score --adapter saarbh/pocket-read-gemma-receiver-2026
+  eval_data: https://huggingface.co/datasets/saarbh/pocket-read-receiver-2026/blob/main/confirmation.jsonl
   post: ''
 partner:
   used: ''
@@ -144,8 +162,9 @@ artifacts:
 agents:
 - name: Codex
   model: GPT-6
-notes: Headline compares base to balanced online timing without coaching. Halo SFT parent and data recorded in extra. All
-  earlier comparisons are retained. See README for the two stages. Removing --adapter and its value scores the base.
-limitations: Simulated expected points. One training seed per recipe. The pressure label is provided. No real-game or general
-  capability testing. Earlier trials and the balanced variant share evaluation seeds.
-extra: {"model": "google/gemma-4-E2B-it", "halo_version": "1.3.0", "training_seed": "9127", "evaluation_seeds": "634217,735029,846137", "job": "6b1df976cc12545d6566197a", "base_revision": "4adf15748de9e1a0097b6274cee9c15836c41c37", "dataset_revision": "622a680fca30b988733470c6f8e6c13f9718a8b7", "original_adapter": "saarbh/pocket-read-gemma4-halo-2026", "original_dataset": "saarbh/pocket-read-halo-2026", "plays_per_policy": "384", "original_data_revision": "686ea66002fb5ef57f35adcc24291ad886d9df8a", "adapter_revision": "8f8fe3c222579e8214abd164fc2f3210f29ce7ba", "evaluation_revision": "622a680fca30b988733470c6f8e6c13f9718a8b7", "target_check": "python competition/pocket/target_check.py", "balanced_adapter": "saarbh/pocket-read-gemma-balanced-2026", "balanced_revision": "8f8fe3c222579e8214abd164fc2f3210f29ce7ba", "balanced_job": "6b1df976cc12545d6566197a", "online_data": "saarbh/pocket-read-rush-2026", "online_data_revision": "622a680fca30b988733470c6f8e6c13f9718a8b7", "online_seeds": "634217,735029,846137", "online_primary": "yes", "supervised_adapter": "saarbh/pocket-read-gemma-pressure-2026", "supervised_data": "saarbh/pocket-read-pressure-2026", "supervised_revision": "df4a7469e425e6fcea772ba01e642c50be2d0cec", "supervised_seed": "8201", "coached_seeds": "324181,450797,561019", "coached_common_valid_delta": "0.0926258656334705", "coached_common_valid_count": "384", "coached_trained_sacks": "0", "coached_base_invalid": "0", "coached_trained_invalid": "0", "coached_widest_delayed": "0.4095311165280822", "coached_bootstrap_95": "[0.003050935980921746, 0.1808630073091106]", "parent_ep": "0.4199241072373616", "common_valid_delta": "0.1758271030274204", "trained_sacks": "0", "parent_sacks": "44", "base_invalid": "0", "trained_invalid": "0"}
+notes: Final paired result uses the revision in selection.json. Development compares the balanced adapter with receiver training.
+  Prior experiments use other seeds. Reproduce all stages from competition/pocket/README.md. Remove --adapter and its value
+  for base scoring.
+limitations: Simulated outcomes, one training seed per stage. Policies observe a pressure indicator. The small exact-match
+  instruction check is a diagnostic only. Performance outside this simulator is unknown.
+extra: {"model": "google/gemma-4-E2B-it", "halo_version": "1.3.0", "base_revision": "4adf15748de9e1a0097b6274cee9c15836c41c37", "original_adapter": "saarbh/pocket-read-gemma4-halo-2026", "original_dataset": "saarbh/pocket-read-halo-2026", "original_data_revision": "686ea66002fb5ef57f35adcc24291ad886d9df8a", "target_check": "python competition/pocket/target_check.py", "balanced_adapter": "saarbh/pocket-read-gemma-balanced-2026", "balanced_revision": "8f8fe3c222579e8214abd164fc2f3210f29ce7ba", "balanced_job": "6b1df976cc12545d6566197a", "online_data": "saarbh/pocket-read-rush-2026", "online_data_revision": "622a680fca30b988733470c6f8e6c13f9718a8b7", "online_seeds": "634217,735029,846137", "online_primary": "yes", "supervised_adapter": "saarbh/pocket-read-gemma-pressure-2026", "supervised_data": "saarbh/pocket-read-pressure-2026", "supervised_revision": "df4a7469e425e6fcea772ba01e642c50be2d0cec", "supervised_seed": "8201", "coached_seeds": "324181,450797,561019", "coached_common_valid_delta": "0.0926258656334705", "coached_common_valid_count": "384", "coached_trained_sacks": "0", "coached_base_invalid": "0", "coached_trained_invalid": "0", "coached_widest_delayed": "0.4095311165280822", "coached_bootstrap_95": "[0.003050935980921746, 0.1808630073091106]", "rush_common_valid_delta": "0.1758271030274204", "rush_trained_sacks": "0", "rush_trained_invalid": "0", "rush_base_invalid": "0", "rush_plays_per_policy": "384", "rush_dataset_revision": "622a680fca30b988733470c6f8e6c13f9718a8b7", "rush_evaluation_revision": "622a680fca30b988733470c6f8e6c13f9718a8b7", "rush_job": "6b1df976cc12545d6566197a", "rush_training_seed": "9127", "rush_evaluation_seeds": "634217,735029,846137", "rush_adapter_revision": "8f8fe3c222579e8214abd164fc2f3210f29ce7ba", "rush_parent_ep": "0.4199241072373616", "rush_parent_sacks": "44", "plays_per_policy": "576", "receiver_candidate": "saarbh/pocket-read-gemma-receiver-2026", "receiver_data": "saarbh/pocket-read-receiver-2026", "receiver_data_revision": "1abbc1871850ef56f163118a7ea9e298361f1052", "receiver_job": "6b1dfcf283f78225c4a1f542", "evaluation_revision": "1abbc1871850ef56f163118a7ea9e298361f1052", "training_seed": "7193", "job": "6b1dfe3c83f78225c4a1f62b", "adapter_revision": "060bc7f51187a2f7dddb9e0ffb6eac23c458fd2f", "evaluation_seeds": "1900813,1902079,1903519", "common_valid_delta": "0.2060566832197692", "common_valid_count": "576", "trained_sacks": "0", "trained_invalid": "0", "base_invalid": "0", "retention_base": "64", "retention_selected": "64", "retention_total": "64", "script_ep": "0.404845024335623", "paired_interval": "[0.11833559913599792, 0.29564746355531174]", "dataset_revision": "1abbc1871850ef56f163118a7ea9e298361f1052"}

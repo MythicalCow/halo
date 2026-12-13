@@ -1,0 +1,41 @@
+{
+  "base": "google/gemma-4-E2B-it",
+  "revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+  "adapter": "saarbh/pocket-read-gemma-receiver-2026",
+  "per_seed": [
+    {
+      "seed": 1900813,
+      "plays": 192,
+      "ep": 0.5144265507697958,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.260416666666667,
+      "both_threw": 96,
+      "same_receiver": 72,
+      "consistent_pair_rate": 0.6875
+    },
+    {
+      "seed": 1902079,
+      "plays": 192,
+      "ep": 0.43647013796488626,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.567708333333333,
+      "both_threw": 96,
+      "same_receiver": 88,
+      "consistent_pair_rate": 0.8229166666666666
+    },
+    {
+      "seed": 1903519,
+      "plays": 192,
+      "ep": 0.6487977784818891,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.520833333333333,
+      "both_threw": 96,
+      "same_receiver": 78,
+      "consistent_pair_rate": 0.7291666666666666
+    }
+  ],
+  "mean_ep": 0.5332314890721904
+}
