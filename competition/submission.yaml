@@ -9,16 +9,25 @@ run:
   hardware: H200
   gpus: 1
   config: competition/pocket/fit.yaml
-  minutes: null
+  minutes: 5.116666666666666
 result:
   metric: Mean expected points gained per play including invalid actions
   unit: EP/play
-  baseline: null
-  value: null
-  repeats: null
+  baseline: 0.2324662494675559
+  value: 0.6169949856286452
+  repeats: 3
   seed: 8201
   conditions: Three fixed seeds, 48 families each, four plays per family, greedy decoding, batch 8.
-  points: []
+  points:
+  - label: Pressure 1900813
+    baseline: 0.28829094313903403
+    value: 0.6034865460988789
+  - label: Pressure 1902079
+    baseline: 0.14032226379864363
+    value: 0.5197610804979308
+  - label: Pressure 1903519
+    baseline: 0.26878554146499006
+    value: 0.7277373302891259
 optimization:
   category: ''
   dataset: ''
@@ -32,8 +41,7 @@ finetune:
   dataset: saarbh/pocket-read-pressure-2026
   dataset_code: competition/pocket/pressure.py
   generated_with: []
-  eval_command: PYTHONPATH="$PWD" python competition/pocket/evaluate.py --unassisted --seed 1900813 --seed 1902079 --seed 1903519 --families 48 --batch 8 --out /tmp/score --adapter
-    saarbh/pocket-read-nemotron-pilot-2026
+  eval_command: PYTHONPATH="$PWD" python competition/pocket/evaluate.py --unassisted --seed 1900813 --seed 1902079 --seed 1903519 --families 48 --batch 8 --out /tmp/score --adapter saarbh/pocket-read-nemotron-pilot-2026
   eval_data: https://huggingface.co/datasets/saarbh/pocket-read-receiver-2026/blob/main/confirmation.jsonl
   post: ''
 partner:
@@ -52,8 +60,6 @@ artifacts:
 agents:
 - name: Codex
   model: GPT-6
-notes: Private pilot pending evaluation.
-limitations: Simulation only. One training seed. Pressure is visible.
-extra:
-  model: nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
-  base_revision: a9904d24bcc1d289a1950fa9d2b978c47cf903b9
+notes: Scores include a penalty of 14 expected points for malformed decisions. The paired interval resamples play families. Remove --adapter and its argument for the base.
+limitations: Synthetic environment, pressure indicator visible, one training seed. The held-out panel was used for previous model families. No general reasoning or real football conclusion.
+extra: {"model": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16", "base_revision": "a9904d24bcc1d289a1950fa9d2b978c47cf903b9", "job": "6b1e45b283f78225c4a23673", "adapter_revision": "da462e163c941b005e5c494d3950c99e5294573b", "plays": "576", "script_ep": "0.404845024335623", "valid_pairs": "576", "valid_delta": "0.3845287361610893", "interval": "[0.3055034611228314, 0.46344548315851436]", "base_invalid": "0", "trained_invalid": "0", "trained_sacks": "0", "seed_wins": "3", "training_job": "6b1e43bacc12545d65665088"}

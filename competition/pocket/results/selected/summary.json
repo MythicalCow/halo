@@ -1,0 +1,41 @@
+{
+  "base": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+  "revision": "a9904d24bcc1d289a1950fa9d2b978c47cf903b9",
+  "adapter": "saarbh/pocket-read-nemotron-pilot-2026",
+  "per_seed": [
+    {
+      "seed": 1900813,
+      "plays": 192,
+      "ep": 0.6034865460988789,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.005208333333333,
+      "both_threw": 96,
+      "same_receiver": 77,
+      "consistent_pair_rate": 0.6875
+    },
+    {
+      "seed": 1902079,
+      "plays": 192,
+      "ep": 0.5197610804979308,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.34375,
+      "both_threw": 96,
+      "same_receiver": 80,
+      "consistent_pair_rate": 0.71875
+    },
+    {
+      "seed": 1903519,
+      "plays": 192,
+      "ep": 0.7277373302891259,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.427083333333333,
+      "both_threw": 96,
+      "same_receiver": 81,
+      "consistent_pair_rate": 0.75
+    }
+  ],
+  "mean_ep": 0.6169949856286452
+}
