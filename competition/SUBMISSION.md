@@ -1,45 +1,38 @@
-# Submission
-
-<!-- One page at most. This file says in words what submission.yaml says in fields, so keep the two in step:
-update this file in the same commit as the manifest, and state no number here that the manifest does not hold. -->
+# Pocket Read
 
 ## Track
 
-- Track: ft-hf
-- Model: Qwen/Qwen3-4B-Instruct-2507
-- Category (optimization tracks): <!-- data-processing | tokenization | sft-step-time | async-rl | weight-sync | other -->
-- Reference row (optimization tracks): <!-- the row ID, the same value as extra.reference_row in submission.yaml -->
-- Best-use tracks: <!-- modal, baseten, nebius, openrouter, firecrawl, lovable, white-circle, or none -->
-- Team lead: @MythicalCow
-- Branch of the public fork that holds the final code: pocket-read-ft-hf (planned, unpublished)
+- ft-hf · Qwen/Qwen3-4B-Instruct-2507
+- Team lead @MythicalCow
+- Planned public branch pocket-read-ft-hf
+- Compute via Hugging Face Jobs. No additional partner tracks.
 
 ## What changed and why
 
-<!-- Three to six sentences: what you changed, where in Halo, and why it is better. -->
+We trained a language model to decide whether to wait or pass in a simulated pocket. A planner averages across defenses that look identical to the quarterback. For each training dialogue we rotate the target letters and replay the same physical decision, so learning one letter is unreliable. Evaluation changes the defensive rotation and target letters while keeping the opening formation fixed.
 
 ## Result
 
-<!-- The headline number without and with your change, the unit, and the conditions that fix it: GPU type and
-count, model, sequence length, batch size, seed, repeats. Then one line per measured point, slowdowns included. -->
+Training and matched evaluation pending. No performance claim.
 
 ## How to reproduce
 
-```bash
-# the one command from run.command in submission.yaml
+Run from the repository root in the Halo 1.3.0 Hopper image on one H200.
+
+```sh
+bash competition/pocket/compare.sh /tmp/pocket-comparison saarbh/pocket-read-qwen3-halo-2026
 ```
 
-<!-- GPUs it needs, the GPU type you measured on, and how many minutes it takes. -->
+The comparison uses the same three seeds, greedy decoding and episode order for each side. See competition/pocket/README.md for the training recipe.
 
 ## What it builds on
 
-<!-- Anyone else's published work you reused, with links, or "nothing". The same entries as builds_on. -->
+Team project Pocket Read, Qwen/Qwen3-4B-Instruct-2507, nflverse / nflfastR aggregates and Pezeshkpour and Hruschka on option-order sensitivity. Links are in the manifest.
 
 ## Limits
 
-<!-- Where it does not help, what it costs, what you did not test. -->
+This measures simulated decisions. The grader is a model of expected points, and repeated variants of a play are correlated.
 
 ## Acknowledgment
-
-<!-- Filled once per participant, after reading the Competition Terms and the README of this branch. -->
 
 - Rules read and accepted by: @thewalkingperson, 2026-12-12
