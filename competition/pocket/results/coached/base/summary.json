@@ -1,0 +1,41 @@
+{
+  "base": "google/gemma-4-E2B-it",
+  "revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+  "adapter": null,
+  "per_seed": [
+    {
+      "seed": 324181,
+      "plays": 128,
+      "ep": 0.3841648350579198,
+      "valid": 1,
+      "sack": 0,
+      "waits": 0.96875,
+      "both_threw": 64,
+      "same_receiver": 27,
+      "consistent_pair_rate": 0.3125
+    },
+    {
+      "seed": 450797,
+      "plays": 128,
+      "ep": 0.40853377485915204,
+      "valid": 1,
+      "sack": 0,
+      "waits": 0.9921875,
+      "both_threw": 64,
+      "same_receiver": 34,
+      "consistent_pair_rate": 0.5
+    },
+    {
+      "seed": 561019,
+      "plays": 128,
+      "ep": 0.45936241674467665,
+      "valid": 1,
+      "sack": 0,
+      "waits": 1.015625,
+      "both_threw": 64,
+      "same_receiver": 44,
+      "consistent_pair_rate": 0.65625
+    }
+  ],
+  "mean_ep": 0.41735367555391617
+}

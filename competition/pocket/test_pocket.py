@@ -3,6 +3,7 @@
 import unittest
 
 from data import demonstration, evaluation, pair, rotate
+from pressure import cases, coached, compact
 from score import metrics, play_batch
 from sim.env import FootballEnv
 from sim.planning import plan_family
@@ -41,6 +42,39 @@ class CompetitionTests(unittest.TestCase):
         self.assertEqual(metrics(rows)["valid"], 0.5)
         self.assertEqual(rows[0]["utility"], -14)
         self.assertEqual(rows[1]["waits"], 1)
+
+    def test_compact_view(self):
+        row = next(cases())
+        p = row["play"]
+        a, b = FootballEnv(p), FootballEnv(dict(p, observation_mode="full"))
+        obs = a.reset()
+        for _ in range(7):
+            self.assertEqual("Pocket HOT" in obs, a.view()["pressure"] >= 0.4)
+            self.assertNotIn(p["fingerprint"], obs)
+            text = "WAIT" if a.view()["can_wait"] else "THROW " + next(iter(p["letters"].values()))
+            obs, *r = a.step(text)
+            self.assertEqual(r, list(b.step(text)[1:]))
+            if a.done:
+                break
+        self.assertTrue(a.done)
+        self.assertEqual(compact(p), p)
+
+    def test_coach_is_advisory(self):
+        hot = False
+        for row in coached():
+            p = row["play"]
+            a, b = FootballEnv(p), FootballEnv(compact(p))
+            x, y = a.reset(), b.reset()
+            while not a.done:
+                self.assertEqual(x.split("\nCoach:")[0], y)
+                self.assertEqual("Coach:" in x, a.view()["pressure"] >= 0.4)
+                hot = hot or "Coach:" in x
+                x, *out = a.step("WAIT")
+                y, *ref = b.step("WAIT")
+                self.assertEqual(out, ref)
+            if hot:
+                break
+        self.assertTrue(hot)
 
     def test_teacher(self):
         worlds = family("pocket-v2-1", "train", 0)

@@ -1,0 +1,98 @@
+{
+  "widest_now": {
+    "per_seed": [
+      {
+        "seed": 178021,
+        "plays": 128,
+        "ep": 0.23575533104216972,
+        "valid": 1,
+        "sack": 0,
+        "waits": 0,
+        "both_threw": 64,
+        "same_receiver": 62,
+        "consistent_pair_rate": 0.96875
+      },
+      {
+        "seed": 210967,
+        "plays": 128,
+        "ep": 0.27814513559834914,
+        "valid": 1,
+        "sack": 0,
+        "waits": 0,
+        "both_threw": 64,
+        "same_receiver": 58,
+        "consistent_pair_rate": 0.90625
+      },
+      {
+        "seed": 253067,
+        "plays": 128,
+        "ep": 0.22057234959948194,
+        "valid": 1,
+        "sack": 0,
+        "waits": 0,
+        "both_threw": 64,
+        "same_receiver": 58,
+        "consistent_pair_rate": 0.90625
+      }
+    ],
+    "mean_ep": 0.24482427208000027,
+    "overall": {
+      "plays": 384,
+      "ep": 0.24482427208000027,
+      "valid": 1,
+      "sack": 0,
+      "waits": 0,
+      "both_threw": 192,
+      "same_receiver": 178,
+      "consistent_pair_rate": 0.9270833333333334
+    }
+  },
+  "widest_after_wait": {
+    "per_seed": [
+      {
+        "seed": 178021,
+        "plays": 128,
+        "ep": 0.4041767402731107,
+        "valid": 1,
+        "sack": 0,
+        "waits": 4.4375,
+        "both_threw": 64,
+        "same_receiver": 64,
+        "consistent_pair_rate": 1.0
+      },
+      {
+        "seed": 210967,
+        "plays": 128,
+        "ep": 0.3954298957912092,
+        "valid": 1,
+        "sack": 0,
+        "waits": 4.453125,
+        "both_threw": 64,
+        "same_receiver": 63,
+        "consistent_pair_rate": 0.984375
+      },
+      {
+        "seed": 253067,
+        "plays": 128,
+        "ep": 0.4643978445530197,
+        "valid": 1,
+        "sack": 0,
+        "waits": 4.796875,
+        "both_threw": 64,
+        "same_receiver": 63,
+        "consistent_pair_rate": 0.984375
+      }
+    ],
+    "mean_ep": 0.4213348268724465,
+    "overall": {
+      "plays": 384,
+      "ep": 0.42133482687244656,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.5625,
+      "both_threw": 192,
+      "same_receiver": 190,
+      "consistent_pair_rate": 0.9895833333333334
+    }
+  }
+}

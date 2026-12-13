@@ -1,0 +1,36 @@
+{
+  "base": {
+    "plays": 384,
+    "ep": 0.38725011522723884,
+    "valid": 1,
+    "sack": 0,
+    "waits": 0.9609375,
+    "both_threw": 192,
+    "same_receiver": 99,
+    "consistent_pair_rate": 0.5052083333333334,
+    "valid_only_ep": 0.38725011522723884,
+    "invalid_count": 0,
+    "sacks": 0
+  },
+  "trained": {
+    "plays": 384,
+    "ep": 0.3223845308870029,
+    "valid": 1,
+    "sack": 0.15625,
+    "waits": 4.658854166666667,
+    "both_threw": 157,
+    "same_receiver": 151,
+    "consistent_pair_rate": 0.6927083333333334,
+    "valid_only_ep": 0.3223845308870029,
+    "invalid_count": 0,
+    "sacks": 60
+  },
+  "delta_ep": -0.0648655843402359,
+  "n_families": 96,
+  "family_bootstrap_95": [
+    -0.18843927027953666,
+    0.054258095872927105
+  ],
+  "common_valid_count": 384,
+  "common_valid_delta": -0.06486558434023591
+}

@@ -2,25 +2,43 @@
 
 Use the Halo 1.3.0 Hopper image pinned by the team's competition base. Run commands from the repository root. The code uses an unchanged Halo trainer. Write outputs outside the repository.
 
-## Reproduce
+## Reproduce the pressure experiment
 
 ```bash
-python competition/pocket/data.py /tmp/pocket-data
-python competition/pocket/verify.py /tmp/pocket-data
+python competition/pocket/pressure.py /tmp/pocket-data
+python competition/pocket/separation.py /tmp/pocket-data
 python -m unittest discover -s competition/pocket
+python competition/pocket/halo_check.py
 bash competition/pocket/train.sh
 bash competition/pocket/compare.sh /tmp/pocket-results /tmp/pocket-output/checkpoint-*
 ```
 
-Use a clean container. The generator creates a new directory of JSONL files and refuses to overwrite existing data. The same files are in the Hugging Face dataset named in the manifest. The training script verifies the training digest and runs one epoch of Halo LoRA SFT on the assistant turns. For scoring alone, pass the manifest's adapter ID to compare.sh instead of the local checkpoint. To score only the base run `python competition/pocket/evaluate.py --out /tmp/base`. Add `--adapter REPO_OR_DIRECTORY` to score a checkpoint. Use a different output directory per run.
+Use a fresh container. For evaluation alone run the command in the manifest. It loads the Hub adapter and the base model revision in evaluate.py. To score only the base, remove the adapter flag and its value from finetune.eval_command. Use new output directories. For an offline CPU audit run the following from the checkout.
 
-## What is learned
+```bash
+python competition/pocket/replay.py competition/pocket/results
+python competition/pocket/control.py
+```
+
+The replay checks every recorded action and recomputes the scores. Its 10,000 paired bootstrap draws resample whole families with seed 4431. They measure scenario variation under fixed weights. The two scripted controls choose maximum current separation immediately or after waiting until the pocket reads HOT or the clock reaches three seconds.
+
+## Why change the report?
+
+Our first policy often waited through contact. We retained the original physics, action grammar and expected points grader. The shorter report gives both policies down, distance, rush geometry, the nearest defender and how quickly the gap is changing. HOT means visible pressure is at least 0.4. It uses current geometry alone. WAIT remains legal until the ordinary time limit. There is no action override at inference.
+
+Training starts from the base model. For each of 240 new families, the planner considers eight hidden combinations of rotation, protection and coverage technique. Backward induction averages returns within indistinguishable histories. The teacher follows the plan until visible pressure reaches 0.4 or the clock reaches three seconds, then uses the best immediate throw. Four worlds per family enter demonstration generation. We permute the letters, replay the same physical choices, discard sacks and deduplicate dialogues. Halo trains on assistant turns in 1,154 examples for three epochs with seed 8201. This is supervised imitation in an interactive environment.
+
+We first evaluated the revised weights without advice on seeds 178021, 210967 and 253067. To repeat that comparison, add `--unassisted` to both evaluate.py calls in compare.sh. The resulting sacks motivated one more test, with weights frozen. The headline comparison uses a new set of families and tells both models to throw when visible pressure is high. No target is supplied. The note changes no legal action, transition or score. Since the families changed, this is not a causal estimate of the effect of advice.
+
+The coached evaluation uses seeds 324181, 450797 and 561019 and fixes 32 new families for each of three seeds. Each has two defensive rotations and two label assignments, giving 384 plays per policy. Half the families have reserved concept and shell combinations. The prompt includes no hidden assignments. Both models use greedy decoding, batch 8 and up to 32 new tokens per action. The score is expected points after the play minus expected points at the snap, including sacks and a −14 penalty for invalid actions. Consistency requires throwing to the same physical player at the same time after relabeling. Sacks count against it.
+
+## Earlier full-view experiment
+
+The original recipe is saved as original.yaml. Use a new container and generate the original data with data.py, then run verify.py on the same directory. To retrain use the launch line in train.sh with original.yaml and the original dataset in /tmp/pocket-data. To score both the first evaluation and its follow-up run `bash competition/pocket/replicate.sh /tmp/earlier ORIGINAL_ADAPTER`. The original adapter ID is in the manifest under extra. The follow-up uses the same weights on 40 families for each of three additional seeds. Both sets informed the later experiment, which uses entirely new families.
+
+### First recipe
 
 The model receives only the user messages and its own actions. WAIT advances half a second, with the risk of a sack. THROW releases to an eligible letter. The simulator adapts a subset of the team's prior Pocket Read 0.7.0 code. The training planner uses backward induction, grouping identical observed histories before choosing an action. It excludes sacks, near ties and duplicate conversations. Label permutations preserve target identity, time and reward. The full training file contains 2,146 conversations. The interactive environment supplies the supervision and closed-loop evaluation. We do not claim an online GRPO run.
-
-## Evaluation
-
-Use 12 new families per seed. Half use held-out concept and defensive shell combinations. Each family starts at 0.5 seconds and contributes two rotations, each played twice with target letters permuted. The evaluation alternates protection and coverage technique by family. Neither hidden assignments nor the planner are sent to the model. The evaluation includes all 144 episodes, with 36 independent families. The headline is mean expected points after the play minus expected points at the snap. Malformed actions incur −14 EP. Report validity separately because reducing invalid actions alone can materially improve this metric. Receiver consistency counts paired throws to the same player at the same time divided by all pairs. Constant strategies can score well on consistency alone.
 
 ## Sources
 

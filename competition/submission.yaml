@@ -6,21 +6,75 @@ description: Post-train a quarterback on observation-conditioned plans paired ac
   timing and target choices on unseen simulated plays.
 base_commit: d18283633f241412d888c2d9a3c3858698be38bd
 run:
-  command: bash competition/pocket/compare.sh /tmp/pocket-comparison saarbh/pocket-read-gemma4-halo-2026
+  command: bash competition/pocket/compare.sh /tmp/pocket-comparison saarbh/pocket-read-gemma-pressure-2026
   config: competition/pocket/gemma.yaml
   gpus: 1
   hardware: H200
-  minutes: null
+  minutes: 2.5692
 result:
   metric: Mean expected points gained per play including invalid actions
   unit: EP/play
-  baseline: null
-  value: null
-  repeats: null
-  seed: null
-  conditions: Greedy, 32 new tokens per action, batch 8, up to seven turns. Paired seeds 14371, 29117 and 44839. Invalid output
-    earns -14 EP.
-  points: []
+  baseline: 0.41735367555391617
+  value: 0.5099795411873866
+  repeats: 3
+  seed: 8201
+  conditions: Same advisory throw cue at visible pressure >= 0.4. Greedy, 32 new tokens per action, batch 8, up to seven turns.
+    Paired seeds 324181, 450797 and 561019. Invalid output earns -14 EP.
+  points:
+  - label: Coached 324181
+    baseline: 0.3841648350579198
+    value: 0.5681419876947305
+  - label: Coached 450797
+    baseline: 0.40853377485915204
+    value: 0.45341670060692885
+  - label: Coached 561019
+    baseline: 0.45936241674467665
+    value: 0.5083799352605007
+  - label: Unassisted 178021
+    baseline: 0.36760797426588593
+    value: 0.2811272551947669
+  - label: Unassisted 210967
+    baseline: 0.4528835993971755
+    value: 0.21246739460086642
+  - label: Unassisted 253067
+    baseline: 0.341258772018655
+    value: 0.4735589428653754
+  - label: Original 14371
+    baseline: 0.11381943619832476
+    value: 0.3811439756676452
+  - label: Original 29117
+    baseline: 0.2516945499696606
+    value: 0.19471648001257894
+  - label: Original 44839
+    baseline: 0.22614868928986542
+    value: 0.6853698733250039
+  - label: Follow-up 78233
+    baseline: 0.261448710884453
+    value: 0.2079747796596878
+  - label: Follow-up 96739
+    baseline: 0.17416130486676848
+    value: 0.041280111677745965
+  - label: Follow-up 116531
+    baseline: 0.13981960234712648
+    value: 0.10132903565857891
+  - label: Unassisted widest now vs delayed 178021
+    baseline: 0.23575533104216972
+    value: 0.4041767402731107
+  - label: Unassisted widest now vs delayed 210967
+    baseline: 0.27814513559834914
+    value: 0.3954298957912092
+  - label: Unassisted widest now vs delayed 253067
+    baseline: 0.22057234959948194
+    value: 0.4643978445530197
+  - label: Widest now vs delayed 324181
+    baseline: 0.28225276927159915
+    value: 0.41540738214347883
+  - label: Widest now vs delayed 450797
+    baseline: 0.2448339816224086
+    value: 0.3201724568780184
+  - label: Widest now vs delayed 561019
+    baseline: 0.2634037402685236
+    value: 0.4930135105627495
 optimization:
   category: ''
   dataset: ''
@@ -28,14 +82,14 @@ optimization:
   dataset_reason: ''
   post: ''
 finetune:
-  checkpoint: ''
+  checkpoint: saarbh/pocket-read-gemma-pressure-2026
   recipe: competition/pocket/gemma.yaml
   command: bash competition/pocket/train.sh
-  dataset: saarbh/pocket-read-halo-2026
-  dataset_code: competition/pocket/data.py
+  dataset: saarbh/pocket-read-pressure-2026
+  dataset_code: competition/pocket/pressure.py
   generated_with: []
-  eval_command: python competition/pocket/evaluate.py --out /tmp/pocket-score --adapter saarbh/pocket-read-gemma4-halo-2026
-  eval_data: https://huggingface.co/datasets/saarbh/pocket-read-halo-2026/blob/main/eval.jsonl
+  eval_command: python competition/pocket/evaluate.py --out /tmp/pocket-score --adapter saarbh/pocket-read-gemma-pressure-2026
+  eval_data: https://huggingface.co/datasets/saarbh/pocket-read-pressure-2026/blob/main/coached.jsonl
   post: ''
 partner:
   used: ''
@@ -48,12 +102,15 @@ builds_on:
 - https://github.com/nflverse/nflverse-data/releases/tag/pbp
 - https://aclanthology.org/2024.findings-naacl.130/
 writeup: ''
-artifacts: []
+artifacts:
+- competition/pocket/results
 agents:
 - name: Codex
   model: GPT-6
-notes: 'Team prior work: Pocket Read 0.7.0. Training uses Halo LoRA SFT on simulation-generated decisions. Remove --adapter
-  and its argument to evaluate the base. Training seed 8201. Private preparation only.'
-limitations: Synthetic motion and expected points, no claim of performance on actual football games. One training run. Paired
-  variants share the same family.
-extra: {"model": "google/gemma-4-E2B-it", "halo_version": "1.3.0", "training_seed": "8201"}
+notes: Pocket Read 0.7.0 is prior team work. Halo LoRA SFT. Remove --adapter and its argument to score the base. Headline
+  uses the coached comparison. Unassisted points use the same weights without a coaching note on earlier seeds. Original and
+  follow-up points use the earlier full-view adapter. Widest points compare two scripted policies. See results for job IDs
+  and actions.
+limitations: Simulated expected points. One training run per recipe, three scenario seeds. Earlier gains weakened on new families.
+  Paired variants share a family. No general capability or real-game validation.
+extra: {"model": "google/gemma-4-E2B-it", "halo_version": "1.3.0", "training_seed": "8201", "evaluation_seeds": "324181,450797,561019", "job": "6b1df48283f78225c4a1f082", "base_revision": "4adf15748de9e1a0097b6274cee9c15836c41c37", "dataset_revision": "f0ce0da418b2292536604914b041bb095a8f8e0f", "original_adapter": "saarbh/pocket-read-gemma4-halo-2026", "original_dataset": "saarbh/pocket-read-halo-2026", "common_valid_delta": "0.0926258656334705", "common_valid_count": "384", "trained_sacks": "0", "base_invalid": "0", "trained_invalid": "0", "plays_per_policy": "384", "widest_delayed": "0.4095311165280822", "bootstrap_95": "[0.003050935980921746, 0.1808630073091106]", "original_data_revision": "686ea66002fb5ef57f35adcc24291ad886d9df8a", "adapter_revision": "df4a7469e425e6fcea772ba01e642c50be2d0cec", "evaluation_revision": "0b5944e8c6890f5092f65fbd32e18ca38b52edc0"}

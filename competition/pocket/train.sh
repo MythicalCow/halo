@@ -2,7 +2,8 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 test ! -e /tmp/pocket-output || { echo 'Use a fresh container for this run.'; exit 1; }
-echo 'ec9b4cbf98cb449d1d81e5f5b76d0990293479d050522fe296cec53b4f8e0607  /tmp/pocket-data/train.jsonl' | sha256sum -c -
+if [[ ! -f /tmp/pocket-data/train.jsonl ]]; then python pressure.py /tmp/pocket-data; fi
+echo '40a5b01c68945544ef7c0b17f51b62a9e1438b822dc765e0ba9e93789ff0ae72  /tmp/pocket-data/train.jsonl' | sha256sum -c -
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 root="$(cd ../.. && pwd)"
 export PYTHONPATH="$root"

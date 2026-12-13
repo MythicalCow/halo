@@ -1,0 +1,41 @@
+{
+  "base": "google/gemma-4-E2B-it",
+  "revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+  "adapter": "saarbh/pocket-read-gemma-pressure-2026",
+  "per_seed": [
+    {
+      "seed": 178021,
+      "plays": 128,
+      "ep": 0.2811272551947669,
+      "valid": 1,
+      "sack": 0.2109375,
+      "waits": 4.625,
+      "both_threw": 48,
+      "same_receiver": 47,
+      "consistent_pair_rate": 0.65625
+    },
+    {
+      "seed": 210967,
+      "plays": 128,
+      "ep": 0.21246739460086642,
+      "valid": 1,
+      "sack": 0.203125,
+      "waits": 4.6015625,
+      "both_threw": 49,
+      "same_receiver": 46,
+      "consistent_pair_rate": 0.59375
+    },
+    {
+      "seed": 253067,
+      "plays": 128,
+      "ep": 0.4735589428653754,
+      "valid": 1,
+      "sack": 0.0546875,
+      "waits": 4.75,
+      "both_threw": 60,
+      "same_receiver": 58,
+      "consistent_pair_rate": 0.828125
+    }
+  ],
+  "mean_ep": 0.3223845308870029
+}

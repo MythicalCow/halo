@@ -1,0 +1,41 @@
+{
+  "base": "google/gemma-4-E2B-it",
+  "revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+  "adapter": "saarbh/pocket-read-gemma4-halo-2026",
+  "per_seed": [
+    {
+      "seed": 78233,
+      "plays": 160,
+      "ep": 0.2079747796596878,
+      "valid": 1,
+      "sack": 0.26875,
+      "waits": 5.54375,
+      "both_threw": 57,
+      "same_receiver": 48,
+      "consistent_pair_rate": 0.575
+    },
+    {
+      "seed": 96739,
+      "plays": 160,
+      "ep": 0.041280111677745965,
+      "valid": 1,
+      "sack": 0.33125,
+      "waits": 5.29375,
+      "both_threw": 52,
+      "same_receiver": 48,
+      "consistent_pair_rate": 0.55
+    },
+    {
+      "seed": 116531,
+      "plays": 160,
+      "ep": 0.10132903565857891,
+      "valid": 1,
+      "sack": 0.2875,
+      "waits": 5.35625,
+      "both_threw": 56,
+      "same_receiver": 46,
+      "consistent_pair_rate": 0.5375
+    }
+  ],
+  "mean_ep": 0.11686130899867089
+}

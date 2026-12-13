@@ -3,24 +3,26 @@
 ## Track
 
 - ft-gemma · google/gemma-4-E2B-it
-- Team lead @MythicalCow
+- Team lead: @MythicalCow
 - Planned public branch pocket-read-ft-gemma
 - Compute via Hugging Face Jobs. No additional partner tracks.
 
 ## What changed and why
 
-We trained a language model to decide whether to wait or pass in a simulated pocket. A planner averages across defenses that look identical to the quarterback. For each training dialogue we rotate the target letters and replay the same physical decision, so learning one letter is unreliable. Evaluation changes the defensive rotation and target letters while keeping the opening formation fixed.
+Our first adapter waited through contact. We shortened the report and taught earlier releases under pressure. We trained a language model to decide whether to wait or pass in a simulated pocket. A planner averages across defenses that look identical to the quarterback. For each training dialogue we rotate the target letters and replay the same physical decision, so learning one letter is unreliable. Evaluation changes the defensive rotation and target letters while keeping the opening formation fixed.
 
 ## Result
 
-Training and matched evaluation pending. No performance claim.
+On 384 simulated plays per policy, mean expected points gained per play went from 0.41735367555391617 to 0.5099795411873866. The base made 0 invalid decisions and the adapter made 0. On 384 plays where both answered legally the paired change was 0.0926258656334705 EP. The trained model took 0 sacks. A scripted policy waiting for high pressure or three seconds before taking the widest receiver scored 0.4095311165280822 EP.
+
+The earlier full-view adapter lost much of its initial advantage on additional plays. We kept both earlier evaluations and both scripted controls in the manifest. The headline uses fresh families. Both policies see the same coaching note when pressure is high. The earlier unassisted comparison uses different families, so changes between sets cannot be attributed to coaching alone.
 
 ## How to reproduce
 
 Run from the repository root in the Halo 1.3.0 Hopper image on one H200.
 
 ```sh
-bash competition/pocket/compare.sh /tmp/pocket-comparison saarbh/pocket-read-gemma4-halo-2026
+bash competition/pocket/compare.sh /tmp/pocket-comparison saarbh/pocket-read-gemma-pressure-2026
 ```
 
 The comparison uses the same three seeds, greedy decoding and episode order for each side. See competition/pocket/README.md for the training recipe.

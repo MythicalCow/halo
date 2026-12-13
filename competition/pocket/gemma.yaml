@@ -1,4 +1,4 @@
-# Pocket Read v2. Evaluate on disjoint families with scripts/eval.py.
+# Pocket Read v2. Evaluate on disjoint families with competition/pocket/evaluate.py.
 model_name_or_path: google/gemma-4-E2B-it
 dataset:
 - /tmp/pocket-data/train.jsonl
@@ -15,8 +15,8 @@ lora_target_modules:
 - o_proj
 per_device_train_batch_size: 1
 per_device_eval_batch_size: 4
-num_train_epochs: 1.0
-gradient_accumulation_steps: 16
+num_train_epochs: 3.0
+gradient_accumulation_steps: 8
 gradient_checkpointing_kwargs:
   use_reentrant: false
 learning_rate: 1.0e-04
