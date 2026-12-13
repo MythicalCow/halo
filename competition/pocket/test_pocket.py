@@ -2,15 +2,24 @@
 
 import unittest
 
+from control import decide
 from data import demonstration, evaluation, pair, rotate
 from pressure import cases, coached, compact
 from score import metrics, play_batch
 from sim.env import FootballEnv
 from sim.planning import plan_family
 from sim.scenarios import family
+from target_check import comparison
 
 
 class CompetitionTests(unittest.TestCase):
+    def test_target_check(self):
+        play = next(coached())["play"]
+        row = play_batch([play], lambda batch: [decide(batch[0], False)])[0]
+        self.assertEqual(comparison(play, row), (row["utility"], row["utility"], 0))
+        with self.assertRaises(ValueError):
+            comparison(play, dict(row, waits=1))
+
     def test_rotations_and_identity(self):
         (p, q), (r, s) = evaluation(14371, 1)
         self.assertEqual(FootballEnv(p).reset(), FootballEnv(r).reset())

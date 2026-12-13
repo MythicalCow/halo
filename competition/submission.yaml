@@ -75,6 +75,15 @@ result:
   - label: Widest now vs delayed 561019
     baseline: 0.2634037402685236
     value: 0.4930135105627495
+  - label: Same-time widest vs trained (all)
+    baseline: 0.4095311165280822
+    value: 0.5255413960366793
+  - label: Same-time widest vs trained (familiar)
+    baseline: 0.36897901614243617
+    value: 0.5088114001381031
+  - label: Same-time widest vs trained (reserved)
+    baseline: 0.4500832169137283
+    value: 0.5422713919352555
 optimization:
   category: ''
   dataset: ''
@@ -113,4 +122,4 @@ notes: Pocket Read 0.7.0 is prior team work. Halo LoRA SFT. Remove --adapter and
   and actions.
 limitations: Simulated expected points. One training run per recipe, three scenario seeds. Earlier gains weakened on new families.
   Paired variants share a family. No general capability or real-game validation.
-extra: {"model": "Qwen/Qwen3-4B-Instruct-2507", "halo_version": "1.3.0", "training_seed": "8201", "evaluation_seeds": "324181,450797,561019", "job": "6b1df48383f78225c4a1f084", "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554", "dataset_revision": "f0ce0da418b2292536604914b041bb095a8f8e0f", "original_adapter": "saarbh/pocket-read-qwen3-halo-2026", "original_dataset": "saarbh/pocket-read-halo-2026", "common_valid_delta": "0.2665000848996181", "common_valid_count": "366", "trained_sacks": "0", "base_invalid": "18", "trained_invalid": "0", "plays_per_policy": "384", "widest_delayed": "0.4095311165280822", "bootstrap_95": "[0.5170342044169731, 1.4624357338701972]", "original_data_revision": "686ea66002fb5ef57f35adcc24291ad886d9df8a", "adapter_revision": "f1217d3e4993c484f51de4b90ace0792ed909cf1", "evaluation_revision": "0b5944e8c6890f5092f65fbd32e18ca38b52edc0"}
+extra: {"model": "Qwen/Qwen3-4B-Instruct-2507", "halo_version": "1.3.0", "training_seed": "8201", "evaluation_seeds": "324181,450797,561019", "job": "6b1df48383f78225c4a1f084", "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554", "dataset_revision": "f0ce0da418b2292536604914b041bb095a8f8e0f", "original_adapter": "saarbh/pocket-read-qwen3-halo-2026", "original_dataset": "saarbh/pocket-read-halo-2026", "common_valid_delta": "0.2665000848996181", "common_valid_count": "366", "trained_sacks": "0", "base_invalid": "18", "trained_invalid": "0", "plays_per_policy": "384", "widest_delayed": "0.4095311165280822", "bootstrap_95": "[0.5170342044169731, 1.4624357338701972]", "original_data_revision": "686ea66002fb5ef57f35adcc24291ad886d9df8a", "adapter_revision": "f1217d3e4993c484f51de4b90ace0792ed909cf1", "evaluation_revision": "0b5944e8c6890f5092f65fbd32e18ca38b52edc0", "target_check": "python competition/pocket/target_check.py"}

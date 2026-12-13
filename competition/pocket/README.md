@@ -43,3 +43,15 @@ The model receives only the user messages and its own actions. WAIT advances hal
 ## Sources
 
 [2024 nflverse / nflfastR play-by-play](https://github.com/nflverse/nflverse-data/releases/tag/pbp), upstream NFL, adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The three aggregate JSON files contain situation frequencies, expected point adjustments, completion rates and smoothed yards after catch. The 2025 season informed validation. No Big Data Bowl rows, identities or tracking frames are included. No endorsement is implied. [Option-order sensitivity](https://aclanthology.org/2024.findings-naacl.130/) motivated the paired control. Training and testing use synthetic trajectories. No external language model wrote the labels.
+
+## Does receiver selection help at the same release time?
+
+Run `python competition/pocket/target_check.py` after replay.py. For each coached play this CPU diagnostic replays the trained policy's waits, then changes only the final target to the receiver with the largest displayed gap. Ties use the first listed receiver. This holds timing and the pressure cue fixed. It measures target choice conditional on the adapter's timing. It cannot establish whether the model learned to manage pressure independently.
+
+| Scenario group | Families | Trained EP | Widest EP | Change | 95% family interval |
+|---|---:|---:|---:|---:|---:|
+| all | 96 | 0.5255 | 0.4095 | +0.1160 | [0.0469, 0.1873] |
+| familiar | 48 | 0.5088 | 0.3690 | +0.1398 | [0.0467, 0.2332] |
+| reserved | 48 | 0.5423 | 0.4501 | +0.0922 | [-0.0099, 0.2011] |
+
+All scenarios are held out. Familiar and reserved refer to concept and defensive shell combinations. These are exploratory cuts of the same 384 coached plays. The interval resamples 96 families overall or 48 in each subset, keeping all four variants together, with 10,000 draws and seed 4431. The data come from one training run. The logs and exact scores are in results/target_check.json and results/coached.
