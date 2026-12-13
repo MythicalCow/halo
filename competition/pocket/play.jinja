@@ -1,0 +1,1 @@
+<s>{% for m in messages %}{% if m.role == 'user' %}[INST] {{ m.content }}[/INST]{% else %} {{ m.content }}</s>{% endif %}{% endfor %}{% if add_generation_prompt %} {% endif %}
