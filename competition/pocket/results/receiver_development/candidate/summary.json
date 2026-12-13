@@ -1,0 +1,41 @@
+{
+  "base": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "adapter": "saarbh/pocket-read-qwen-receiver-2026",
+  "per_seed": [
+    {
+      "seed": 1009003,
+      "plays": 96,
+      "ep": 0.3894486244574972,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.645833333333333,
+      "both_threw": 48,
+      "same_receiver": 44,
+      "consistent_pair_rate": 0.9166666666666666
+    },
+    {
+      "seed": 1009837,
+      "plays": 96,
+      "ep": 0.6493177076995432,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.5625,
+      "both_threw": 48,
+      "same_receiver": 39,
+      "consistent_pair_rate": 0.8125
+    },
+    {
+      "seed": 1011149,
+      "plays": 96,
+      "ep": 0.6472317979388469,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.583333333333333,
+      "both_threw": 48,
+      "same_receiver": 43,
+      "consistent_pair_rate": 0.8958333333333334
+    }
+  ],
+  "mean_ep": 0.5619993766986291
+}

@@ -1,5 +1,46 @@
 # Pocket Read · White Circle Halo Competition
 
+## Locked evaluation
+
+Use the Halo 1.3.0 Hopper image from the pinned base and run from the checkout root. For the measured result use the following commands. The last two lines independently check release logs and simple instruction following.
+
+```bash
+bash competition/pocket/confirm.sh /tmp/confirmation saarbh/pocket-read-qwen-balanced-2026
+python competition/pocket/locked.py /tmp/confirmation
+python competition/pocket/retention.py saarbh/pocket-read-qwen-balanced-2026 /tmp/retention.json
+```
+
+For CPU replay on a clean checkout run the following commands. Use new directories to generate data.
+
+```bash
+python competition/pocket/export_receiver.py /tmp/receiver-data
+python competition/pocket/locked.py competition/pocket/results/receiver_development --development
+python competition/pocket/locked.py competition/pocket/results/receiver_confirmation
+```
+
+### Model decision
+
+The rule in selection.md was recorded before the new training runs. On 288 validation plays, the balanced timing model earned 0.55620 and the candidate earned 0.56200 EP per play. The candidate won 2 seeds. Its gain on reserved combinations was +0.00404. Sacks changed from 0 to 0 and invalid actions from 0 to 0. We retained the balanced timing adapter. The weights recorded in selection.json were locked before either confirmation job started. The results directories preserve summaries, actions, training rewards and job receipts.
+
+### Confirmation and limitations
+
+The base and selected adapter each encountered the same 144 new families. The 576 episodes include both rotations and two letter assignments. Generation used greedy batch 32, up to 32 tokens per action. Paired change was +1.42872 EP, 95% family bootstrap interval [0.995155610130832, 1.9092952132159333]. On mutually valid plays the change was +0.35218. The difference from a scripted policy waiting for pressure or three seconds before throwing to the widest receiver was +0.14792, interval [0.06621909087789273, 0.23042511752679026]. Intervals reflect 10,000 resamples of whole families with seed 4431. The unassisted report includes a HOT or STABLE indicator. We did not vary the weights after checking these outcomes. On 64 simple prompts the base matched 62 answers and the selected adapter matched 62 after trimming whitespace. See retention.json for every response. This narrow check cannot establish general capability retention.
+
+### Training and selection recipe
+
+1. Follow the earlier supervised and online recipes below. The online stage loads the pinned pressure checkpoint in online.py. Its output is the balanced adapter. Stored artifacts use the exact pinned parent at each stage.
+2. The [receiver curriculum and evaluation sets](https://huggingface.co/datasets/saarbh/pocket-read-receiver-2026/tree/1abbc1871850ef56f163118a7ea9e298361f1052) include 384 new training families, 72 validation families and 144 confirmation families. export_receiver.py checks for overlapping family fingerprints and exact compact opening prompts across stages.
+3. To reproduce the candidate from the pinned balanced adapter, run the commands below. The candidate optimizes the probability-weighted utility of eligible receivers under a temperature of 2. We score every target at each release state, normalize utilities with Halo group-relative advantages and penalize low release confidence. A single pass uses 48 batches of eight histories, seed 7193. This extra stage is included in the selected model only when the development gate passes.
+
+```bash
+export PYTHONPATH="$PWD"
+python competition/pocket/receiver.py /tmp/receiver
+bash competition/pocket/select.sh /tmp/development saarbh/pocket-read-qwen-balanced-2026 saarbh/pocket-read-qwen-receiver-2026
+python competition/pocket/locked.py /tmp/development --development
+```
+
+## Earlier experiments
+
 Use the Halo 1.3.0 Hopper image pinned by the team's competition base. Run commands from the repository root. The supervised stage uses an unchanged Halo trainer. For the online stage see [Online timing experiment](#online-timing-experiment). Write outputs outside the repository.
 
 ## Reproduce the pressure experiment
