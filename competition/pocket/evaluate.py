@@ -13,6 +13,8 @@ from pressure import FINAL, SEEDS, compact
 from score import metrics, play_batch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
+from halo.models.families.nemotron_h import apply_nemotron_h_patches
+
 BASE = "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
 REV = "a9904d24bcc1d289a1950fa9d2b978c47cf903b9"
 
@@ -41,6 +43,7 @@ def main():
     tok.eos_token = "<|im_end|>"
     if tok.pad_token_id is None:
         tok.pad_token = tok.eos_token
+    apply_nemotron_h_patches()
     model = AutoModelForCausalLM.from_pretrained(
         args.base,
         revision=args.revision,

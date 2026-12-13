@@ -32,7 +32,7 @@ finetune:
   dataset: saarbh/pocket-read-pressure-2026
   dataset_code: competition/pocket/pressure.py
   generated_with: []
-  eval_command: python competition/pocket/evaluate.py --unassisted --seed 1900813 --seed 1902079 --seed 1903519 --families 48 --batch 8 --out /tmp/score --adapter
+  eval_command: PYTHONPATH="$PWD" python competition/pocket/evaluate.py --unassisted --seed 1900813 --seed 1902079 --seed 1903519 --families 48 --batch 8 --out /tmp/score --adapter
     saarbh/pocket-read-nemotron-pilot-2026
   eval_data: https://huggingface.co/datasets/saarbh/pocket-read-receiver-2026/blob/main/confirmation.jsonl
   post: ''
