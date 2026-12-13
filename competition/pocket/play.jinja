@@ -1,0 +1,1 @@
+<|begin_of_text|>{% for m in messages %}{% if m.role == 'user' %}<|start|>user<|message|>{{ m.content }}<|eot|>{% else %}<|start|>assistant to=user<|message|>{{ m.content }}<|eot|>{% endif %}{% endfor %}{% if add_generation_prompt %}<|start|>assistant to=user<|message|>{% endif %}
