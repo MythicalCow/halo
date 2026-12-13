@@ -1,0 +1,41 @@
+{
+  "base": "openai/gpt-oss-20b",
+  "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "adapter": "saarbh/pocket-read-gpt-oss-pilot-2026",
+  "per_seed": [
+    {
+      "seed": 1900813,
+      "plays": 192,
+      "ep": 0.5240079653811791,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.125,
+      "both_threw": 96,
+      "same_receiver": 82,
+      "consistent_pair_rate": 0.8541666666666666
+    },
+    {
+      "seed": 1902079,
+      "plays": 192,
+      "ep": 0.48495580823404466,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.505208333333333,
+      "both_threw": 96,
+      "same_receiver": 85,
+      "consistent_pair_rate": 0.875
+    },
+    {
+      "seed": 1903519,
+      "plays": 192,
+      "ep": 0.716476673181963,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.484375,
+      "both_threw": 96,
+      "same_receiver": 76,
+      "consistent_pair_rate": 0.7708333333333334
+    }
+  ],
+  "mean_ep": 0.5751468155990622
+}

@@ -1,0 +1,41 @@
+{
+  "base": "openai/gpt-oss-20b",
+  "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "adapter": null,
+  "per_seed": [
+    {
+      "seed": 1900813,
+      "plays": 192,
+      "ep": 0.2664443085552783,
+      "valid": 1,
+      "sack": 0,
+      "waits": 0,
+      "both_threw": 96,
+      "same_receiver": 40,
+      "consistent_pair_rate": 0.4166666666666667
+    },
+    {
+      "seed": 1902079,
+      "plays": 192,
+      "ep": 0.14755519687669066,
+      "valid": 1,
+      "sack": 0,
+      "waits": 0,
+      "both_threw": 96,
+      "same_receiver": 36,
+      "consistent_pair_rate": 0.375
+    },
+    {
+      "seed": 1903519,
+      "plays": 192,
+      "ep": 0.2704096361210293,
+      "valid": 1,
+      "sack": 0,
+      "waits": 0,
+      "both_threw": 96,
+      "same_receiver": 46,
+      "consistent_pair_rate": 0.4791666666666667
+    }
+  ],
+  "mean_ep": 0.22813638051766608
+}
