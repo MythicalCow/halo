@@ -1,0 +1,84 @@
+{
+  "base": {
+    "plays": 384,
+    "ep": 0.36713582921515003,
+    "valid": 1,
+    "sack": 0,
+    "waits": 1.0078125,
+    "both_threw": 192,
+    "same_receiver": 93,
+    "consistent_pair_rate": 0.4270833333333333,
+    "valid_only_ep": 0.36713582921515003,
+    "invalid_count": 0,
+    "sacks": 0
+  },
+  "parent": {
+    "plays": 384,
+    "ep": 0.4199241072373616,
+    "valid": 1,
+    "sack": 0.11458333333333333,
+    "waits": 4.669270833333333,
+    "both_threw": 167,
+    "same_receiver": 141,
+    "consistent_pair_rate": 0.6302083333333334,
+    "valid_only_ep": 0.4199241072373616,
+    "invalid_count": 0,
+    "sacks": 44
+  },
+  "online": {
+    "plays": 384,
+    "ep": 0.5429629322425704,
+    "valid": 1,
+    "sack": 0,
+    "waits": 4.669270833333333,
+    "both_threw": 192,
+    "same_receiver": 143,
+    "consistent_pair_rate": 0.7291666666666666,
+    "valid_only_ep": 0.5429629322425704,
+    "invalid_count": 0,
+    "sacks": 0
+  },
+  "script": {
+    "plays": 384,
+    "ep": 0.4500127457754211,
+    "valid": 1,
+    "sack": 0,
+    "waits": 4.65625,
+    "both_threw": 192,
+    "same_receiver": 190,
+    "consistent_pair_rate": 0.9895833333333334,
+    "valid_only_ep": 0.4500127457754211,
+    "invalid_count": 0,
+    "sacks": 0
+  },
+  "vs_parent": {
+    "delta": 0.12303882500520881,
+    "interval": [
+      0.031661585936713386,
+      0.220147365785748
+    ],
+    "valid_delta": 0.12303882500520881,
+    "valid_pairs": 384,
+    "reserved_delta": 0.09440684503386436
+  },
+  "vs_base": {
+    "delta": 0.1758271030274204,
+    "interval": [
+      0.07997572722085047,
+      0.2697977547239774
+    ],
+    "valid_delta": 0.1758271030274204,
+    "valid_pairs": 384,
+    "reserved_delta": 0.11634395348678668
+  },
+  "vs_script": {
+    "delta": 0.09295018646714931,
+    "interval": [
+      0.026392158675457866,
+      0.15974034587345606
+    ],
+    "valid_delta": 0.09295018646714931,
+    "valid_pairs": 384,
+    "reserved_delta": 0.07794863049240122
+  }
+}

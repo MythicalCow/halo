@@ -1,0 +1,11 @@
+{
+  "id": "6b1df976cc12545d6566197a",
+  "model": "saarbh/pocket-read-gemma-balanced-2026",
+  "revision": "d37bb9303f33736e7ad20320945f6143cdbdf6dd",
+  "hardware": "h200",
+  "duration_seconds": 269.841,
+  "command_seconds": [
+    106.144,
+    152.9
+  ]
+}

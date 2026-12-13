@@ -1,0 +1,96 @@
+{
+  "one_wait": {
+    "seeds": [
+      {
+        "seed": 634217,
+        "plays": 128,
+        "ep": 0.18993666873327042,
+        "valid": 1,
+        "sack": 0,
+        "waits": 1,
+        "both_threw": 64,
+        "same_receiver": 64,
+        "consistent_pair_rate": 1.0
+      },
+      {
+        "seed": 735029,
+        "plays": 128,
+        "ep": 0.2836180694502757,
+        "valid": 1,
+        "sack": 0,
+        "waits": 1,
+        "both_threw": 64,
+        "same_receiver": 62,
+        "consistent_pair_rate": 0.96875
+      },
+      {
+        "seed": 846137,
+        "plays": 128,
+        "ep": 0.2697252908750229,
+        "valid": 1,
+        "sack": 0,
+        "waits": 1,
+        "both_threw": 64,
+        "same_receiver": 54,
+        "consistent_pair_rate": 0.84375
+      }
+    ],
+    "overall": {
+      "plays": 384,
+      "ep": 0.2477600096861897,
+      "valid": 1,
+      "sack": 0,
+      "waits": 1,
+      "both_threw": 192,
+      "same_receiver": 180,
+      "consistent_pair_rate": 0.9375
+    }
+  },
+  "pressure": {
+    "seeds": [
+      {
+        "seed": 634217,
+        "plays": 128,
+        "ep": 0.37113305552176074,
+        "valid": 1,
+        "sack": 0,
+        "waits": 4.65625,
+        "both_threw": 64,
+        "same_receiver": 64,
+        "consistent_pair_rate": 1.0
+      },
+      {
+        "seed": 735029,
+        "plays": 128,
+        "ep": 0.533502949223776,
+        "valid": 1,
+        "sack": 0,
+        "waits": 4.515625,
+        "both_threw": 64,
+        "same_receiver": 64,
+        "consistent_pair_rate": 1.0
+      },
+      {
+        "seed": 846137,
+        "plays": 128,
+        "ep": 0.44540223258072675,
+        "valid": 1,
+        "sack": 0,
+        "waits": 4.796875,
+        "both_threw": 64,
+        "same_receiver": 62,
+        "consistent_pair_rate": 0.96875
+      }
+    ],
+    "overall": {
+      "plays": 384,
+      "ep": 0.4500127457754211,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.65625,
+      "both_threw": 192,
+      "same_receiver": 190,
+      "consistent_pair_rate": 0.9895833333333334
+    }
+  }
+}

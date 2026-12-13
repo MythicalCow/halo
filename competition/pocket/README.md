@@ -1,6 +1,6 @@
 # Pocket Read · White Circle Halo Competition
 
-Use the Halo 1.3.0 Hopper image pinned by the team's competition base. Run commands from the repository root. The code uses an unchanged Halo trainer. Write outputs outside the repository.
+Use the Halo 1.3.0 Hopper image pinned by the team's competition base. Run commands from the repository root. The supervised stage uses an unchanged Halo trainer. For the online stage see [Online timing experiment](#online-timing-experiment). Write outputs outside the repository.
 
 ## Reproduce the pressure experiment
 
@@ -13,7 +13,7 @@ bash competition/pocket/train.sh
 bash competition/pocket/compare.sh /tmp/pocket-results /tmp/pocket-output/checkpoint-*
 ```
 
-Use a fresh container. For evaluation alone run the command in the manifest. It loads the Hub adapter and the base model revision in evaluate.py. To score only the base, remove the adapter flag and its value from finetune.eval_command. Use new output directories. For an offline CPU audit run the following from the checkout.
+Use a fresh container. For the latest evaluation alone run the command in the manifest. It loads the Hub adapter and the base model revision in evaluate.py. To score only the base, remove the adapter flag and its value from finetune.eval_command. Use new output directories. For an offline CPU audit run the following from the checkout.
 
 ```bash
 python competition/pocket/replay.py competition/pocket/results
@@ -28,7 +28,7 @@ Our first policy often waited through contact. We retained the original physics,
 
 Training starts from the base model. For each of 240 new families, the planner considers eight hidden combinations of rotation, protection and coverage technique. Backward induction averages returns within indistinguishable histories. The teacher follows the plan until visible pressure reaches 0.4 or the clock reaches three seconds, then uses the best immediate throw. Four worlds per family enter demonstration generation. We permute the letters, replay the same physical choices, discard sacks and deduplicate dialogues. Halo trains on assistant turns in 1,154 examples for three epochs with seed 8201. This is supervised imitation in an interactive environment.
 
-We first evaluated the revised weights without advice on seeds 178021, 210967 and 253067. To repeat that comparison, add `--unassisted` to both evaluate.py calls in compare.sh. The resulting sacks motivated one more test, with weights frozen. The headline comparison uses a new set of families and tells both models to throw when visible pressure is high. No target is supplied. The note changes no legal action, transition or score. Since the families changed, this is not a causal estimate of the effect of advice.
+We first evaluated the revised weights without advice on seeds 178021, 210967 and 253067. To repeat that comparison, add `--unassisted` to both evaluate.py calls in compare.sh. The resulting sacks motivated one more test, with weights frozen. The coached comparison uses a new set of families and tells both models to throw when visible pressure is high. No target is supplied. The note changes no legal action, transition or score. Since the families changed, this is not a causal estimate of the effect of advice.
 
 The coached evaluation uses seeds 324181, 450797 and 561019 and fixes 32 new families for each of three seeds. Each has two defensive rotations and two label assignments, giving 384 plays per policy. Half the families have reserved concept and shell combinations. The prompt includes no hidden assignments. Both models use greedy decoding, batch 8 and up to 32 new tokens per action. The score is expected points after the play minus expected points at the snap, including sacks and a −14 penalty for invalid actions. Consistency requires throwing to the same physical player at the same time after relabeling. Sacks count against it.
 
@@ -55,3 +55,39 @@ Run `python competition/pocket/target_check.py` after replay.py. For each coache
 | reserved | 48 | 0.5344 | 0.4889 | +0.0455 | [-0.0558, 0.1557] |
 
 All scenarios are held out. Familiar and reserved refer to concept and defensive shell combinations. These are exploratory cuts of the same 384 coached plays. The interval resamples 96 families overall or 48 in each subset, keeping all four variants together, with 10,000 draws and seed 4431. The data come from one training run. The logs and exact scores are in results/target_check.json and results/coached.
+
+## Online timing experiment
+
+Can the quarterback manage the pocket without the instruction to throw? All three policies get the same compact field report, including the HOT or STABLE label computed from current rush geometry. They receive no coaching sentence and may take any legal action. This measures response to an explicit pressure indicator. It does not test whether the model can infer pressure from raw coordinates alone.
+
+### Reproduction
+
+Use the same pinned Halo 1.3.0 checkout and Hopper image as above. Start from the trained pressure adapter pinned in online.py. From the repository root on one H200 run the following commands, using the two Hub IDs shown.
+
+```bash
+export PYTHONPATH="$PWD"
+python competition/pocket/rush_data.py /tmp/rush-data
+python competition/pocket/online.py --balanced /tmp/new-adapter
+bash competition/pocket/blind.sh /tmp/blind saarbh/pocket-read-gemma-pressure-2026 saarbh/pocket-read-gemma-balanced-2026
+python competition/pocket/online_report.py /tmp/blind
+```
+
+The blind.sh command reproduces the comparison from saved weights. To score a local retraining, replace the last argument to blind.sh with /tmp/new-adapter. Generation is greedy with batch size 16, a 32-token cap per decision, and at most seven decisions. The evaluation uses 32 new families for each seed 634217, 735029 and 846137. It starts from the first observation and scores all plays. The online report verifies action logs against the simulator and resamples whole families. For a CPU audit use the saved results path instead of /tmp/blind.
+
+### Method
+
+We sampled 240 histories from 207 new training families, half high pressure and half stable. Prefixes follow WAIT until high pressure or 2.5 seconds. The training algorithm updates the timing decision with a single on-policy gradient step per batch, using Halo's group_relative_advantages on the actual final change in expected points. Each group has eight samples of WAIT or THROW, restricted to their first distinctive tokens at temperature 3 after the ACTION prefix. The model generates the receiver and subsequent actions greedily. Identical continuations within a batch are reused. Only the binary timing action contributes to the policy gradient. This is a custom single-device training loop using Halo's advantage function, separate from Halo's distributed GRPO trainer.
+
+We use 30 batches of eight histories, seed 9127, an advantage standard deviation floor of 0.15 and gradient clipping at 1. The first trial optimized reward alone. The balanced recipe adds a classification loss to preserve waiting in stable states and encourage a release in high pressure. Its labels follow the alternating order checked by rush_data.py. It uses 0.35 times the group-relative loss plus cross-entropy on the two logits at temperature 2. This auxiliary signal encodes a timing heuristic. No action is forced during evaluation. Results reflect one training seed and synthetic outcomes.
+
+### Results without the coaching note
+
+[Online training and evaluation data](https://huggingface.co/datasets/saarbh/pocket-read-rush-2026/tree/622a680fca30b988733470c6f8e6c13f9718a8b7). The supervised starting checkpoint is [saarbh/pocket-read-gemma-pressure-2026](https://huggingface.co/saarbh/pocket-read-gemma-pressure-2026). The online checkpoint is [saarbh/pocket-read-gemma-balanced-2026](https://huggingface.co/saarbh/pocket-read-gemma-balanced-2026). Run `python competition/pocket/online_report.py competition/pocket/results/balanced/blind` to verify the comparison.
+
+| Recipe | Base EP | Supervised EP | Online EP | Online sacks | Mean waits | Change vs supervised | 95% family interval |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| balanced | 0.36714 | 0.41992 | 0.54296 | 0 | 4.67 | +0.12304 | [0.03166, 0.22015] |
+
+Gemma’s reward-only trial stopped at a non-finite gradient before evaluation. The balanced trial used unpadded single-example gradient calculations and a lower learning rate. The earlier coached and unassisted experiments used different families. Compare policies within each matched set. The previous adapter took 44 sacks. The base returned 0 invalid decisions and the balanced adapter returned 0. On 384 plays with valid actions from both, the balanced adapter gained +0.17583 EP relative to base.
+
+Run `python competition/pocket/timing.py` for the two scripted controls. Waiting once and throwing to the widest receiver earned 0.24776 EP. Waiting for high pressure or three seconds and then taking the widest receiver earned 0.45001 EP. The balanced policy's paired difference from that second rule was +0.09295 EP, with 95% interval [0.02639, 0.15974]. This comparison uses 10,000 paired bootstrap draws over whole families.
