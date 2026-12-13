@@ -1,0 +1,38 @@
+{
+  "all": {
+    "families": 96,
+    "plays": 384,
+    "trained_ep": 0.5099795411873866,
+    "widest_ep": 0.435021844534177,
+    "different_target": 265,
+    "delta_ep": 0.07495769665320963,
+    "family_bootstrap_95": [
+      0.007140783486542744,
+      0.14581313188113032
+    ]
+  },
+  "familiar": {
+    "families": 48,
+    "plays": 192,
+    "trained_ep": 0.48560335644178176,
+    "widest_ep": 0.3811751862788057,
+    "different_target": 143,
+    "delta_ep": 0.10442817016297605,
+    "family_bootstrap_95": [
+      0.02127501556043089,
+      0.1909492780966962
+    ]
+  },
+  "reserved": {
+    "families": 48,
+    "plays": 192,
+    "trained_ep": 0.5343557259329916,
+    "widest_ep": 0.4888685027895484,
+    "different_target": 122,
+    "delta_ep": 0.045487223143443216,
+    "family_bootstrap_95": [
+      -0.055798269740870904,
+      0.15572914655534675
+    ]
+  }
+}

@@ -17,6 +17,8 @@ On 384 simulated plays per policy, mean expected points gained per play went fro
 
 The earlier full-view adapter lost much of its initial advantage on additional plays. We kept both earlier evaluations and both scripted controls in the manifest. The headline uses fresh families. Both policies see the same coaching note when pressure is high. The earlier unassisted comparison uses different families, so changes between sets cannot be attributed to coaching alone.
 
+Holding the trained release times fixed, choosing the widest receiver scored 0.435021844534177 EP. See the README for the paired uncertainty analysis.
+
 ## How to reproduce
 
 Run from the repository root in the Halo 1.3.0 Hopper image on one H200.
