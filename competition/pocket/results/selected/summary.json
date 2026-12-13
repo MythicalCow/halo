@@ -1,0 +1,41 @@
+{
+  "base": "meta-models/Muse-Glimmer-30B",
+  "revision": "1297fd7dfeac4598948a5d15886968435c81c2b7",
+  "adapter": "saarbh/pocket-read-meta-pilot-2026",
+  "per_seed": [
+    {
+      "seed": 1900813,
+      "plays": 192,
+      "ep": 0.5954231353415217,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.109375,
+      "both_threw": 96,
+      "same_receiver": 80,
+      "consistent_pair_rate": 0.8020833333333334
+    },
+    {
+      "seed": 1902079,
+      "plays": 192,
+      "ep": 0.5475982807022102,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.364583333333333,
+      "both_threw": 96,
+      "same_receiver": 83,
+      "consistent_pair_rate": 0.7916666666666666
+    },
+    {
+      "seed": 1903519,
+      "plays": 192,
+      "ep": 0.8062902844697557,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.369791666666667,
+      "both_threw": 96,
+      "same_receiver": 83,
+      "consistent_pair_rate": 0.8229166666666666
+    }
+  ],
+  "mean_ep": 0.6497705668378292
+}
