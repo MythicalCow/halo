@@ -9,16 +9,25 @@ run:
   hardware: H200
   gpus: 1
   config: competition/pocket/fit.yaml
-  minutes: null
+  minutes: 18.883333333333333
 result:
   metric: Mean expected points gained per play including invalid actions
   unit: EP/play
-  baseline: null
-  value: null
-  repeats: null
+  baseline: -6.000037501884321
+  value: 0.5895401041287585
+  repeats: 3
   seed: 8201
   conditions: Three fixed seeds, 48 families each, four plays per family, greedy decoding, batch 8.
-  points: []
+  points:
+  - label: Pressure 1900813
+    baseline: -6.034851852190799
+    value: 0.5563354303051031
+  - label: Pressure 1902079
+    baseline: -5.260257330683043
+    value: 0.4882097934379952
+  - label: Pressure 1903519
+    baseline: -6.70500332277912
+    value: 0.7240750886431772
 optimization:
   category: ''
   dataset: ''
@@ -32,8 +41,7 @@ finetune:
   dataset: saarbh/pocket-read-pressure-2026
   dataset_code: competition/pocket/pressure.py
   generated_with: []
-  eval_command: python competition/pocket/evaluate.py --unassisted --seed 1900813 --seed 1902079 --seed 1903519 --families 48 --batch 8 --out /tmp/score --adapter
-    saarbh/pocket-read-inkling-pilot-2026
+  eval_command: python competition/pocket/evaluate.py --unassisted --seed 1900813 --seed 1902079 --seed 1903519 --families 48 --batch 8 --out /tmp/score --adapter saarbh/pocket-read-inkling-pilot-2026
   eval_data: https://huggingface.co/datasets/saarbh/pocket-read-receiver-2026/blob/main/confirmation.jsonl
   post: ''
 partner:
@@ -52,8 +60,6 @@ artifacts:
 agents:
 - name: Codex
   model: GPT-6
-notes: Private pilot pending evaluation.
-limitations: Simulation only. One training seed. Pressure is visible.
-extra:
-  model: thinkingmachines/Inkling-2-Mini
-  base_revision: 5703cc202c340ac1bfcaa761345d5fd4cfc1d21c
+notes: Scores include a penalty of 14 expected points for malformed decisions. The paired interval resamples play families. Remove --adapter and its argument for the base.
+limitations: Synthetic environment, pressure indicator visible, one training seed. The held-out panel was used for previous model families. No general reasoning or real football conclusion.
+extra: {"model": "thinkingmachines/Inkling-2-Mini", "base_revision": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c", "job": "6b1e43b6cc12545d65665085", "adapter_revision": "7a294a66dc9f64280596b24c602593ea56615822", "plays": "576", "script_ep": "0.404845024335623", "valid_pairs": "324", "valid_delta": "0.30032624530757734", "interval": "[5.7522328643398035, 7.43159931315391]", "base_invalid": "252", "trained_invalid": "0", "trained_sacks": "0", "seed_wins": "3"}

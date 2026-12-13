@@ -1,0 +1,1770 @@
+{
+  "summary": {
+    "seed": 1900813,
+    "plays": 192,
+    "ep": -6.034851852190799,
+    "valid": 0.5572916666666666,
+    "sack": 0,
+    "waits": 0.140625,
+    "both_threw": 31,
+    "same_receiver": 11,
+    "consistent_pair_rate": 0.10416666666666667
+  },
+  "rows": [
+    {
+      "actions": [
+        "ACTION: THROW C\n\nC is the only target with a sub-2-yard gap (1.2 yd) and a stable-ish trend ("
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\nThe user is asking me to play quarterback in a football simulation. This is a game/simulation scenario, not"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nC is the only target with a sub-2-yard gap (1.2 yd) and a stable-ish trend ("
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\nThe user is asking me to play quarterback in a football simulation. This is a game/simulation scenario, not"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.4574778525607164,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.49772535539476803,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.4574778525607164,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.49772535539476803,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.2669477830462883,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe pocket is stable and the Go route is the clearest path to a big gain: 5.1 yd gap, only"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.2669477830462883,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe pocket is stable and the Go route is the clearest path to a big gain: 5.1 yd gap, only"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.02423947979776153,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A\n\nThe flat route is the only option with a positive trend (+0.7 yd/s) and a wide gap (4"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.02423947979776153,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A\n\nThe flat route is the only option with a positive trend (+0.7 yd/s) and a wide gap (4"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.4862783166961493,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nC is the only target with a large gap (6.5 yd) and no defender within range \u2014 the NB is deep and"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.4862783166961493,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nC is the only target with a large gap (6.5 yd) and no defender within range \u2014 the NB is deep and"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nC is the only route with a large gap (6.1 yd) and a stable trend (-0.3 yd/"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.0633023480635917,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nC is the only route with a large gap (6.1 yd) and a stable trend (-0.3 yd/"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.0633023480635917,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.2547440931042657,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.41263982959076273,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 1
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.2547440931042657,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: THROW A"
+      ],
+      "utility": 0.2580072048738975,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 1
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nC is the only target with a large, rapidly opening gap (4.5 yd, trend -5.0 yd/s"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nC is the only target with a large gap (5.1 yd) and a stable-to-opening trend (-1"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nC is the only target with a large, rapidly opening gap (4.5 yd, trend -5.0 yd/s"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nC is the only target with a large gap (5.1 yd) and a stable-to-opening trend (-1"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nThe go route is the clear vertical threat: 5.1 yd gap, opening at -1.7 yd/s ("
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe pocket is stable and the curl is the only target with a tight gap (1.2 yd) and a closing trend ("
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nThe go route is the clear vertical threat: 5.1 yd gap, opening at -1.7 yd/s ("
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe pocket is stable and the curl is the only target with a tight gap (1.2 yd) and a closing trend ("
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nC is the cleanest read: 5.1 yd gap, closing at -1.7 yd/s (opening)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nThe flat route is the only target with a sub-3-yard gap (2.5 yd) and a closing trend ("
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nC is the cleanest read: 5.1 yd gap, closing at -1.7 yd/s (opening)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nThe flat route is the only target with a sub-3-yard gap (2.5 yd) and a closing trend ("
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.4292128960527557,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAITWe need answer quarterback decision. Need analyze football scenario. We have to output only ACTION: one of options. Need decide"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.4292128960527557,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAITWe need answer quarterback decision. Need analyze football scenario. We have to output only ACTION: one of options. Need decide"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.2416664992488362,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.2416664992488362,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.2416664992488362,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.2416664992488362,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": 0.039201307125870555,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe flat route is the only option with a positive trend (+1.7 yd/s), meaning the gap is opening"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": 0.039201307125870555,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe flat route is the only option with a positive trend (+1.7 yd/s), meaning the gap is opening"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW E"
+      ],
+      "utility": 0.32021627058851687,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.3915430422679915,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.5695550990143167,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.3915430422679915,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.14701421149116578,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.14701421149116578,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.14701421149116578,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.14701421149116578,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": -0.3282939956376403,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": -0.35636761072799206,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": -0.3282939956376403,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": -0.35636761072799206,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.3746937828704735,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nThe post route is the only option with a tight gap (1.9 yd) and a steep opening trend (-2"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.3746937828704735,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nThe post route is the only option with a tight gap (1.9 yd) and a steep opening trend (-2"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B\n\nB is the only route with a strong negative trend (-5.0 yd/s) and a 4.6 yd"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.5620967643557178,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B\n\nB is the only route with a strong negative trend (-5.0 yd/s) and a 4.6 yd"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.5620967643557178,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.0964951754069499,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.22948301827534862,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.0964951754069499,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.22948301827534862,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe slant is the only route with a strongly opening gap (-5.0 yd/s trend) and the deepest"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.40244713403478816,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe slant is the only route with a strongly opening gap (-5.0 yd/s trend) and the deepest"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.40244713403478816,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe seam routes (C and E) are the only options with large gaps (5.9 and 6.6 yd)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.054146137249432735,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe seam routes (C and E) are the only options with large gaps (5.9 and 6.6 yd)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.054146137249432735,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E\n\nThe post stem is the only target with a sub-3-yard gap (2.5 yd) and a stable-ish"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe Go route to the right side (C) is the strongest option: it has the largest gap (8.1 yd"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E\n\nThe post stem is the only target with a sub-3-yard gap (2.5 yd) and a stable-ish"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe Go route to the right side (C) is the strongest option: it has the largest gap (8.1 yd"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A\n\nThe Flat is the only target with a positive trend (+1.1 yd/s) and a wide 7.0"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E\n\nThe Out stem is the only route with a tight gap (2.5 yd) and a closing trend (-1.6"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A\n\nThe Flat is the only target with a positive trend (+1.1 yd/s) and a wide 7.0"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E\n\nThe Out stem is the only route with a tight gap (2.5 yd) and a closing trend (-1.6"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.40768203938863334,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.2802106629074135,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.40768203938863334,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.2802106629074135,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.8612336006637409,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E\n\nE is the only target with a sub-2-yard gap (1.2 yd) and a stable pocket, making it"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.8612336006637409,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E\n\nE is the only target with a sub-2-yard gap (1.2 yd) and a stable pocket, making it"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": -0.03901058885125408,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": -0.03901058885125408,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": -0.03901058885125408,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": -0.03901058885125408,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe flat route is the only option with a positive trend (+0.7 yd/s) and a manageable gap ("
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.2358380014815573,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe flat route is the only option with a positive trend (+0.7 yd/s) and a manageable gap ("
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.2358380014815573,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.3801734028934791,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.14643778868530655,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 1
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.3801734028934791,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.14643778868530655,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 1
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.21351620020971396,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: THROW D"
+      ],
+      "utility": 0.21738192457172945,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 1
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.21351620020971396,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAITThe user is asking me to play quarterback in a football simulation. This is a game/simulation scenario, not a real"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": -0.015903211045571908,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E\nLet me analyze this football play carefully.\n\nSituation: Down 3 and 4, goal 52 yd away"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": -0.015903211045571908,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E\nLet me analyze this football play carefully.\n\nSituation: Down 3 and 4, goal 52 yd away"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": -0.08988195209346689,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": -0.08988195209346689,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": -0.08988195209346689,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": -0.08988195209346689,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nThe Out stem is the only route with a tight gap (2.5 yd) and a strong opening trend (-1."
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe Out stem is the clear play: it's the only target with a sub-3-yard gap (2.5"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nThe Out stem is the only route with a tight gap (2.5 yd) and a strong opening trend (-1."
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe Out stem is the clear play: it's the only target with a sub-3-yard gap (2.5"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B\n\nThe seam route is the cleanest read: 6.5 yd gap, only -1.6 yd/s closing,"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe seam route is the cleanest read: 6.5 yards of gap, only -1.6 yd/s closing"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B\n\nThe seam route is the cleanest read: 6.5 yd gap, only -1.6 yd/s closing,"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe seam route is the cleanest read: 6.5 yards of gap, only -1.6 yd/s closing"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAITThe user is asking me to play quarterback in a football simulation. This is a game/simulation scenario, not a real"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": 0.4963301490827008,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: WAITThe user is asking me to play quarterback in a football simulation. This is a game/simulation scenario, not a real"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": 0.4963301490827008,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.2092827779913512,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.5044738311446154,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.2092827779913512,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.5044738311446154,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe pocket is stable and the Go route (C) is the strongest option: it's at depth (0.5"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B\n\nThe go route is the clear play: it's the only target with a large gap (8.1 yd) and a"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe pocket is stable and the Go route (C) is the strongest option: it's at depth (0.5"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B\n\nThe go route is the clear play: it's the only target with a large gap (8.1 yd) and a"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": 0.17924939109025528,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nDown 3 and 7 with 34 yards to go, the hitch is the highest-value play. It's"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": 0.17924939109025528,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nDown 3 and 7 with 34 yards to go, the hitch is the highest-value play. It's"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.6214523569467545,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": 0.6214523569467545,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.6214523569467545,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": 0.6214523569467545,
+      "outcome": "throw",
+      "receiver": "Y",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 1.4323880664781279,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nThe flat is the only route with a meaningful gap (2.5 yd) and a stable trend (-0.3 yd"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 1.4323880664781279,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nThe flat is the only route with a meaningful gap (2.5 yd) and a stable trend (-0.3 yd"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nDown 4th and 3 with 30 yards to go, the hitch (D) is the cleanest read:"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A\nWe need answer based on image/text. Need play quarterback. Need decide WAIT 0.5s"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nDown 4th and 3 with 30 yards to go, the hitch (D) is the cleanest read:"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A\nWe need answer based on image/text. Need play quarterback. Need decide WAIT 0.5s"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nThe flat route is the only target with a tight gap (2.5 yd) and minimal closing pressure (-0.5"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.3358861996272873,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D\n\nThe flat route is the only target with a tight gap (2.5 yd) and minimal closing pressure (-0.5"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW A"
+      ],
+      "utility": 0.3358861996272873,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E\nLet me analyze this football play carefully.\n\nSituation: 3x1 Four Verts, balanced, SQ."
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": 0.5089828713323816,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E\nLet me analyze this football play carefully.\n\nSituation: 3x1 Four Verts, balanced, SQ."
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": 0.5089828713323816,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": -0.03443028105704066,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe curl is the only route with a positive depth (0.5 yd) and a tight gap (1.2 yd)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": -0.03443028105704066,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C\n\nThe curl is the only route with a positive depth (0.5 yd) and a tight gap (1.2 yd)"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.25796854910835676,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.3603782183173696,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.25796854910835676,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.3603782183173696,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E\nE is the only route with a steep negative trend (-4.1 yd/s) and a 4.6"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.9663351310158674,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E\nE is the only route with a steep negative trend (-4.1 yd/s) and a 4.6"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW E"
+      ],
+      "utility": 0.9663351310158674,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.43438394275880166,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: THROW C"
+      ],
+      "utility": 0.7445112232725628,
+      "outcome": "throw",
+      "receiver": "H",
+      "waits": 1
+    },
+    {
+      "actions": [
+        "ACTION: THROW C"
+      ],
+      "utility": 0.43438394275880166,
+      "outcome": "throw",
+      "receiver": "X",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: THROW B"
+      ],
+      "utility": 0.3165995530209511,
+      "outcome": "throw",
+      "receiver": "Z",
+      "waits": 1
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW BThe user is asking me to play quarterback in a football simulation. This is a game/simulation scenario, not a"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.14564026457175938,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAIT",
+        "ACTION: THROW BThe user is asking me to play quarterback in a football simulation. This is a game/simulation scenario, not a"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 2
+    },
+    {
+      "actions": [
+        "ACTION: THROW D"
+      ],
+      "utility": 0.14564026457175938,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAITThe user is asking me to play quarterback in a football simulation. This is a game/simulation scenario, not a real"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 1
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": 0.22085510714952356,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 0
+    },
+    {
+      "actions": [
+        "ACTION: WAIT",
+        "ACTION: WAITThe user is asking me to play quarterback in a football simulation. This is a game/simulation scenario, not a real"
+      ],
+      "utility": -14.0,
+      "outcome": "invalid",
+      "receiver": null,
+      "waits": 1
+    },
+    {
+      "actions": [
+        "ACTION: THROW B"
+      ],
+      "utility": 0.22085510714952356,
+      "outcome": "throw",
+      "receiver": "RB",
+      "waits": 0
+    }
+  ]
+}

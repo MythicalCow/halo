@@ -1,0 +1,41 @@
+{
+  "base": "thinkingmachines/Inkling-2-Mini",
+  "revision": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+  "adapter": "saarbh/pocket-read-inkling-pilot-2026",
+  "per_seed": [
+    {
+      "seed": 1900813,
+      "plays": 192,
+      "ep": 0.5563354303051031,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.234375,
+      "both_threw": 96,
+      "same_receiver": 77,
+      "consistent_pair_rate": 0.71875
+    },
+    {
+      "seed": 1902079,
+      "plays": 192,
+      "ep": 0.4882097934379952,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.401041666666667,
+      "both_threw": 96,
+      "same_receiver": 82,
+      "consistent_pair_rate": 0.6979166666666666
+    },
+    {
+      "seed": 1903519,
+      "plays": 192,
+      "ep": 0.7240750886431772,
+      "valid": 1,
+      "sack": 0,
+      "waits": 4.4375,
+      "both_threw": 96,
+      "same_receiver": 81,
+      "consistent_pair_rate": 0.71875
+    }
+  ],
+  "mean_ep": 0.5895401041287585
+}

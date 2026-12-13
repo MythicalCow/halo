@@ -1,0 +1,41 @@
+{
+  "base": "thinkingmachines/Inkling-2-Mini",
+  "revision": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+  "adapter": null,
+  "per_seed": [
+    {
+      "seed": 1900813,
+      "plays": 192,
+      "ep": -6.034851852190799,
+      "valid": 0.5572916666666666,
+      "sack": 0,
+      "waits": 0.140625,
+      "both_threw": 31,
+      "same_receiver": 11,
+      "consistent_pair_rate": 0.10416666666666667
+    },
+    {
+      "seed": 1902079,
+      "plays": 192,
+      "ep": -5.260257330683043,
+      "valid": 0.6197916666666666,
+      "sack": 0,
+      "waits": 0.13020833333333334,
+      "both_threw": 37,
+      "same_receiver": 5,
+      "consistent_pair_rate": 0.052083333333333336
+    },
+    {
+      "seed": 1903519,
+      "plays": 192,
+      "ep": -6.70500332277912,
+      "valid": 0.5104166666666666,
+      "sack": 0,
+      "waits": 0.11979166666666667,
+      "both_threw": 25,
+      "same_receiver": 4,
+      "consistent_pair_rate": 0.041666666666666664
+    }
+  ],
+  "mean_ep": -6.000037501884321
+}
