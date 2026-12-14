@@ -4,7 +4,7 @@ partner_tracks: []
 title: Pocket Read | Learning when to pass under disguised coverage
 description: Train a simulated quarterback with Halo supervised learning, then optimize release timing with group-relative
   simulator rewards and a pressure classification loss.
-base_commit: d18283633f241412d888c2d9a3c3858698be38bd
+base_commit: "d18283633f241412d888c2d9a3c3858698be38bd"
 run:
   command: bash competition/pocket/confirm.sh /tmp/confirmation saarbh/pocket-read-qwen-balanced-2026
   config: competition/pocket/online.py
@@ -163,18 +163,18 @@ finetune:
   eval_command: python competition/pocket/evaluate.py --unassisted --seed 1900813 --seed 1902079 --seed 1903519 --families
     48 --batch 32 --out /tmp/score --adapter saarbh/pocket-read-qwen-balanced-2026
   eval_data: https://huggingface.co/datasets/saarbh/pocket-read-receiver-2026/blob/main/confirmation.jsonl
-  post: ''
+  post: https://x.com/saar_bhatia/status/2132309539789885625
 partner:
   used: ''
   url: ''
   video: ''
-final_review: false
+final_review: true
 trajectories: []
 builds_on:
 - https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
 - https://github.com/nflverse/nflverse-data/releases/tag/pbp
 - https://aclanthology.org/2024.findings-naacl.130/
-writeup: ''
+writeup: https://huggingface.co/spaces/saarbh/pocket-read-ft-hf-2026
 artifacts:
 - competition/pocket/results
 agents:
