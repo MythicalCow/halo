@@ -43,18 +43,18 @@ finetune:
   generated_with: []
   eval_command: python competition/pocket/evaluate.py --unassisted --seed 1900813 --seed 1902079 --seed 1903519 --families 48 --batch 8 --out /tmp/score --adapter saarbh/pocket-read-mistral-pilot-2026
   eval_data: https://huggingface.co/datasets/saarbh/pocket-read-receiver-2026/blob/main/confirmation.jsonl
-  post: ''
+  post: https://x.com/saar_bhatia/status/2132309604541608204
 partner:
   used: ''
   url: ''
   video: ''
-final_review: false
+final_review: true
 trajectories: []
 builds_on:
 - https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3
 - https://github.com/nflverse/nflverse-data/releases/tag/pbp
 - https://aclanthology.org/2024.findings-naacl.130/
-writeup: ''
+writeup: https://huggingface.co/spaces/saarbh/pocket-read-ft-mistral-2026
 artifacts:
 - competition/pocket/results
 agents:
